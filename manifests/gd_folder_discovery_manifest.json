@@ -1,0 +1,1760 @@
+{
+  "gd_root": "C:\\Users\\animeshs\\GD",
+  "total_dirs_inspected": 276,
+  "harvested_extra_records": 4394,
+  "folders": [
+    {
+      "folder": ".tmp.drivedownload",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": ".tmp.driveupload",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "AdvancedRegressionModels",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "Ageing",
+      "status": "tier1_full",
+      "total_lit": 19,
+      "harvested": 19
+    },
+    {
+      "folder": "Algebra",
+      "status": "tier2_filtered",
+      "total_lit": 9,
+      "harvested": 0
+    },
+    {
+      "folder": "Algo",
+      "status": "tier2_filtered",
+      "total_lit": 50,
+      "harvested": 0
+    },
+    {
+      "folder": "Alzheimers",
+      "status": "tier1_full",
+      "total_lit": 87,
+      "harvested": 87
+    },
+    {
+      "folder": "Anamoly",
+      "status": "tier2_filtered",
+      "total_lit": 11,
+      "harvested": 0
+    },
+    {
+      "folder": "Anatomy",
+      "status": "tier1_full",
+      "total_lit": 2,
+      "harvested": 2
+    },
+    {
+      "folder": "Ancestry",
+      "status": "tier1_full",
+      "total_lit": 115,
+      "harvested": 115
+    },
+    {
+      "folder": "Astro",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Atlas",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Audio",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Audio overviews",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Auz",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Ayurveda",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "Azure",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "BBR",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "Batch",
+      "status": "tier1_full",
+      "total_lit": 118,
+      "harvested": 118
+    },
+    {
+      "folder": "BioDataML",
+      "status": "tier2_filtered",
+      "total_lit": 2,
+      "harvested": 0
+    },
+    {
+      "folder": "Bioenergy",
+      "status": "tier1_full",
+      "total_lit": 2,
+      "harvested": 2
+    },
+    {
+      "folder": "Bioinformatics",
+      "status": "tier1_full",
+      "total_lit": 42,
+      "harvested": 42
+    },
+    {
+      "folder": "Biomarker",
+      "status": "tier1_full",
+      "total_lit": 43,
+      "harvested": 43
+    },
+    {
+      "folder": "Biotech",
+      "status": "tier1_full",
+      "total_lit": 13,
+      "harvested": 13
+    },
+    {
+      "folder": "Brain",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "CCBB",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "CICD",
+      "status": "tier2_filtered",
+      "total_lit": 87,
+      "harvested": 5
+    },
+    {
+      "folder": "CMGM",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "CML",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Carbon",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "CdeCMx2020-NetworkBiology",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Chemistry",
+      "status": "tier1_full",
+      "total_lit": 11,
+      "harvested": 11
+    },
+    {
+      "folder": "ChromeX",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Chromebook Wallpaper",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Climate",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Codon",
+      "status": "tier1_full",
+      "total_lit": 3,
+      "harvested": 3
+    },
+    {
+      "folder": "Colab Notebooks",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Collagen",
+      "status": "tier1_full",
+      "total_lit": 2,
+      "harvested": 2
+    },
+    {
+      "folder": "CometWrapper",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Computing",
+      "status": "tier2_filtered",
+      "total_lit": 92,
+      "harvested": 3
+    },
+    {
+      "folder": "Copilot",
+      "status": "tier2_filtered",
+      "total_lit": 14,
+      "harvested": 5
+    },
+    {
+      "folder": "Crapome",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "Crypto",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "DIA",
+      "status": "tier1_full",
+      "total_lit": 362,
+      "harvested": 362
+    },
+    {
+      "folder": "DIAnn",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "DL",
+      "status": "tier2_filtered",
+      "total_lit": 219,
+      "harvested": 15
+    },
+    {
+      "folder": "DS",
+      "status": "tier2_filtered",
+      "total_lit": 3,
+      "harvested": 0
+    },
+    {
+      "folder": "DashBoard",
+      "status": "tier2_filtered",
+      "total_lit": 242,
+      "harvested": 8
+    },
+    {
+      "folder": "Debug",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "Dhamma",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Diffusion",
+      "status": "tier2_filtered",
+      "total_lit": 25,
+      "harvested": 0
+    },
+    {
+      "folder": "Distance",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "Draw",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Drug",
+      "status": "tier1_full",
+      "total_lit": 14,
+      "harvested": 14
+    },
+    {
+      "folder": "EDA",
+      "status": "tier2_filtered",
+      "total_lit": 26,
+      "harvested": 1
+    },
+    {
+      "folder": "Economics",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Edu",
+      "status": "tier2_filtered",
+      "total_lit": 3,
+      "harvested": 0
+    },
+    {
+      "folder": "Enzyme",
+      "status": "tier1_full",
+      "total_lit": 5,
+      "harvested": 5
+    },
+    {
+      "folder": "Evolution",
+      "status": "tier1_full",
+      "total_lit": 10,
+      "harvested": 10
+    },
+    {
+      "folder": "Exercise",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "ExplainAI",
+      "status": "tier2_filtered",
+      "total_lit": 52,
+      "harvested": 13
+    },
+    {
+      "folder": "FB",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "FDR",
+      "status": "tier1_full",
+      "total_lit": 30,
+      "harvested": 30
+    },
+    {
+      "folder": "FT",
+      "status": "tier2_filtered",
+      "total_lit": 12,
+      "harvested": 1
+    },
+    {
+      "folder": "Finance",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Font",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Food",
+      "status": "tier1_full",
+      "total_lit": 9,
+      "harvested": 9
+    },
+    {
+      "folder": "Fourier",
+      "status": "tier2_filtered",
+      "total_lit": 5,
+      "harvested": 0
+    },
+    {
+      "folder": "FreeEnergy",
+      "status": "tier2_filtered",
+      "total_lit": 15,
+      "harvested": 5
+    },
+    {
+      "folder": "GDP",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "GNN",
+      "status": "tier2_filtered",
+      "total_lit": 22,
+      "harvested": 3
+    },
+    {
+      "folder": "GSoC",
+      "status": "tier2_filtered",
+      "total_lit": 19,
+      "harvested": 0
+    },
+    {
+      "folder": "GWAS",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Game",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "GenAI",
+      "status": "tier2_filtered",
+      "total_lit": 2,
+      "harvested": 0
+    },
+    {
+      "folder": "Google AI Studio",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Google Buzz",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Graph",
+      "status": "tier2_filtered",
+      "total_lit": 14,
+      "harvested": 1
+    },
+    {
+      "folder": "Harappa",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Hypno",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "IOT",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "ISLR",
+      "status": "tier2_filtered",
+      "total_lit": 2,
+      "harvested": 0
+    },
+    {
+      "folder": "ImageQuant",
+      "status": "tier1_full",
+      "total_lit": 20,
+      "harvested": 20
+    },
+    {
+      "folder": "Immuno",
+      "status": "tier1_full",
+      "total_lit": 83,
+      "harvested": 83
+    },
+    {
+      "folder": "Information",
+      "status": "tier2_filtered",
+      "total_lit": 6,
+      "harvested": 2
+    },
+    {
+      "folder": "Knowlegde",
+      "status": "tier2_filtered",
+      "total_lit": 5,
+      "harvested": 0
+    },
+    {
+      "folder": "LLM",
+      "status": "tier2_filtered",
+      "total_lit": 708,
+      "harvested": 66
+    },
+    {
+      "folder": "Language",
+      "status": "tier2_filtered",
+      "total_lit": 17,
+      "harvested": 2
+    },
+    {
+      "folder": "Law",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Life",
+      "status": "tier1_full",
+      "total_lit": 5,
+      "harvested": 5
+    },
+    {
+      "folder": "MCP",
+      "status": "tier2_filtered",
+      "total_lit": 186,
+      "harvested": 18
+    },
+    {
+      "folder": "ML",
+      "status": "tier2_filtered",
+      "total_lit": 126,
+      "harvested": 5
+    },
+    {
+      "folder": "MR",
+      "status": "tier1_full",
+      "total_lit": 7,
+      "harvested": 7
+    },
+    {
+      "folder": "MSI",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "MSToolkit",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "MZ1",
+      "status": "tier1_full",
+      "total_lit": 200,
+      "harvested": 200
+    },
+    {
+      "folder": "Mac",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Map",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "MathBio",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "Matrix",
+      "status": "tier2_filtered",
+      "total_lit": 37,
+      "harvested": 2
+    },
+    {
+      "folder": "Medicine",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Metaproteome",
+      "status": "tier1_full",
+      "total_lit": 3,
+      "harvested": 3
+    },
+    {
+      "folder": "Meter",
+      "status": "tier2_filtered",
+      "total_lit": 3,
+      "harvested": 0
+    },
+    {
+      "folder": "Misinfo",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "Mitochondria",
+      "status": "tier1_full",
+      "total_lit": 2,
+      "harvested": 2
+    },
+    {
+      "folder": "Mobile",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Modomics",
+      "status": "tier1_full",
+      "total_lit": 4,
+      "harvested": 4
+    },
+    {
+      "folder": "Mojo",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Monetize",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Money",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Musix",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Myeloma",
+      "status": "tier1_full",
+      "total_lit": 22,
+      "harvested": 22
+    },
+    {
+      "folder": "NA",
+      "status": "tier1_full",
+      "total_lit": 73,
+      "harvested": 73
+    },
+    {
+      "folder": "NLP",
+      "status": "tier2_filtered",
+      "total_lit": 16,
+      "harvested": 0
+    },
+    {
+      "folder": "NYT",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Non-Parametric-Transformers",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Nord",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Norm",
+      "status": "tier1_full",
+      "total_lit": 17,
+      "harvested": 17
+    },
+    {
+      "folder": "Notes",
+      "status": "tier2_filtered",
+      "total_lit": 39,
+      "harvested": 1
+    },
+    {
+      "folder": "OCD",
+      "status": "tier1_full",
+      "total_lit": 32,
+      "harvested": 32
+    },
+    {
+      "folder": "Offline",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Oncology",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Optimization",
+      "status": "tier2_filtered",
+      "total_lit": 57,
+      "harvested": 0
+    },
+    {
+      "folder": "Outlier",
+      "status": "tier2_filtered",
+      "total_lit": 11,
+      "harvested": 0
+    },
+    {
+      "folder": "PROMEC",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "PTM",
+      "status": "tier1_full",
+      "total_lit": 98,
+      "harvested": 98
+    },
+    {
+      "folder": "PTMjulia",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Pathology",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Peptidome",
+      "status": "tier1_full",
+      "total_lit": 20,
+      "harvested": 20
+    },
+    {
+      "folder": "PerseusPy-ReplicateCorrelation",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Pets",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Philosophy",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Physics",
+      "status": "tier2_filtered",
+      "total_lit": 48,
+      "harvested": 1
+    },
+    {
+      "folder": "Placebo",
+      "status": "tier1_full",
+      "total_lit": 3,
+      "harvested": 3
+    },
+    {
+      "folder": "Plasma",
+      "status": "tier1_full",
+      "total_lit": 28,
+      "harvested": 28
+    },
+    {
+      "folder": "Play Books Notes",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Pollution",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Pool",
+      "status": "tier1_full",
+      "total_lit": 2,
+      "harvested": 2
+    },
+    {
+      "folder": "Power",
+      "status": "tier1_full",
+      "total_lit": 3,
+      "harvested": 3
+    },
+    {
+      "folder": "Python",
+      "status": "tier2_filtered",
+      "total_lit": 29,
+      "harvested": 0
+    },
+    {
+      "folder": "QA",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Quantum",
+      "status": "tier2_filtered",
+      "total_lit": 3,
+      "harvested": 0
+    },
+    {
+      "folder": "R",
+      "status": "tier2_filtered",
+      "total_lit": 38,
+      "harvested": 0
+    },
+    {
+      "folder": "RL",
+      "status": "tier2_filtered",
+      "total_lit": 10,
+      "harvested": 0
+    },
+    {
+      "folder": "Raku",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "RawFileReader",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "RawTools",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "Reading",
+      "status": "tier2_filtered",
+      "total_lit": 3,
+      "harvested": 0
+    },
+    {
+      "folder": "Reads",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "RealtimeSearch",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Replication",
+      "status": "tier1_full",
+      "total_lit": 4,
+      "harvested": 4
+    },
+    {
+      "folder": "Robotics",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "SQL",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "SageMathGroupTheory",
+      "status": "tier2_filtered",
+      "total_lit": 26,
+      "harvested": 0
+    },
+    {
+      "folder": "SiB-R",
+      "status": "tier2_filtered",
+      "total_lit": 5,
+      "harvested": 0
+    },
+    {
+      "folder": "Simulation",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "Sleep",
+      "status": "tier1_full",
+      "total_lit": 10,
+      "harvested": 10
+    },
+    {
+      "folder": "Social",
+      "status": "tier2_filtered",
+      "total_lit": 73,
+      "harvested": 8
+    },
+    {
+      "folder": "Spatial",
+      "status": "tier1_full",
+      "total_lit": 160,
+      "harvested": 160
+    },
+    {
+      "folder": "Statistics",
+      "status": "tier2_filtered",
+      "total_lit": 167,
+      "harvested": 9
+    },
+    {
+      "folder": "Stream",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "Structure",
+      "status": "tier1_full",
+      "total_lit": 144,
+      "harvested": 144
+    },
+    {
+      "folder": "Survival",
+      "status": "tier1_full",
+      "total_lit": 45,
+      "harvested": 45
+    },
+    {
+      "folder": "SystemsBiology",
+      "status": "tier1_full",
+      "total_lit": 6,
+      "harvested": 6
+    },
+    {
+      "folder": "TDA",
+      "status": "tier2_filtered",
+      "total_lit": 2,
+      "harvested": 0
+    },
+    {
+      "folder": "TFP",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "TV",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Tax",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "TeX",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Time",
+      "status": "tier2_filtered",
+      "total_lit": 32,
+      "harvested": 3
+    },
+    {
+      "folder": "TopDown",
+      "status": "tier1_full",
+      "total_lit": 5,
+      "harvested": 5
+    },
+    {
+      "folder": "Topology",
+      "status": "tier2_filtered",
+      "total_lit": 35,
+      "harvested": 5
+    },
+    {
+      "folder": "Transform",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "Travel",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Trees",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Tweet",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Unity",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "VR",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "Vesicles",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "Virus",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "WGCNA",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "Yoga",
+      "status": "tier2_filtered",
+      "total_lit": 2,
+      "harvested": 1
+    },
+    {
+      "folder": "Zotero",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "android",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "autoML",
+      "status": "tier2_filtered",
+      "total_lit": 7,
+      "harvested": 0
+    },
+    {
+      "folder": "backup",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "bayes",
+      "status": "tier2_filtered",
+      "total_lit": 131,
+      "harvested": 14
+    },
+    {
+      "folder": "biomedical_knowledge_graph",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "biowasm",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "bwa",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "cOmics",
+      "status": "tier1_full",
+      "total_lit": 219,
+      "harvested": 219
+    },
+    {
+      "folder": "category",
+      "status": "tier2_filtered",
+      "total_lit": 5,
+      "harvested": 0
+    },
+    {
+      "folder": "causal",
+      "status": "tier2_filtered",
+      "total_lit": 314,
+      "harvested": 117
+    },
+    {
+      "folder": "cells",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "chantGPT",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "chipSeq",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "clock-ticker",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "cloud",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "cluster",
+      "status": "tier2_filtered",
+      "total_lit": 20,
+      "harvested": 3
+    },
+    {
+      "folder": "coFractionation",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "corona",
+      "status": "tier1_full",
+      "total_lit": 27,
+      "harvested": 27
+    },
+    {
+      "folder": "deConv",
+      "status": "tier1_full",
+      "total_lit": 2,
+      "harvested": 2
+    },
+    {
+      "folder": "depMap",
+      "status": "tier1_full",
+      "total_lit": 5,
+      "harvested": 5
+    },
+    {
+      "folder": "diffExpr",
+      "status": "tier1_full",
+      "total_lit": 150,
+      "harvested": 150
+    },
+    {
+      "folder": "emsdk",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "enrichment",
+      "status": "tier1_full",
+      "total_lit": 116,
+      "harvested": 116
+    },
+    {
+      "folder": "epidemiology",
+      "status": "tier1_full",
+      "total_lit": 15,
+      "harvested": 15
+    },
+    {
+      "folder": "epigenome",
+      "status": "tier1_full",
+      "total_lit": 4,
+      "harvested": 4
+    },
+    {
+      "folder": "ergodic",
+      "status": "tier2_filtered",
+      "total_lit": 7,
+      "harvested": 1
+    },
+    {
+      "folder": "esm",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "eulerian-remote-heartrate-detection",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "eulerr.co",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "folding",
+      "status": "tier1_full",
+      "total_lit": 4,
+      "harvested": 4
+    },
+    {
+      "folder": "fraud",
+      "status": "tier2_filtered",
+      "total_lit": 2,
+      "harvested": 0
+    },
+    {
+      "folder": "fuzzyLife",
+      "status": "tier2_filtered",
+      "total_lit": 9,
+      "harvested": 2
+    },
+    {
+      "folder": "genomics",
+      "status": "tier1_full",
+      "total_lit": 108,
+      "harvested": 108
+    },
+    {
+      "folder": "git",
+      "status": "tier2_filtered",
+      "total_lit": 5,
+      "harvested": 0
+    },
+    {
+      "folder": "go",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "heroku",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "hpc",
+      "status": "tier2_filtered",
+      "total_lit": 172,
+      "harvested": 16
+    },
+    {
+      "folder": "icon",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "inTax2026",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "intervene-shiny",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "javascript",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "jax",
+      "status": "tier2_filtered",
+      "total_lit": 4,
+      "harvested": 0
+    },
+    {
+      "folder": "js",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "julia",
+      "status": "tier2_filtered",
+      "total_lit": 18,
+      "harvested": 0
+    },
+    {
+      "folder": "libR",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "lipidomics",
+      "status": "tier1_full",
+      "total_lit": 8,
+      "harvested": 8
+    },
+    {
+      "folder": "localize",
+      "status": "tier1_full",
+      "total_lit": 2,
+      "harvested": 2
+    },
+    {
+      "folder": "mRNA",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "math",
+      "status": "tier2_filtered",
+      "total_lit": 98,
+      "harvested": 1
+    },
+    {
+      "folder": "maxLFQ",
+      "status": "tier1_full",
+      "total_lit": 5,
+      "harvested": 5
+    },
+    {
+      "folder": "metabolomics",
+      "status": "tier1_full",
+      "total_lit": 165,
+      "harvested": 165
+    },
+    {
+      "folder": "metanalysis",
+      "status": "tier1_full",
+      "total_lit": 4,
+      "harvested": 4
+    },
+    {
+      "folder": "mhcquant",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "miRNA",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "microbiome",
+      "status": "tier1_full",
+      "total_lit": 147,
+      "harvested": 147
+    },
+    {
+      "folder": "ms1searchpy",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "network",
+      "status": "tier2_filtered",
+      "total_lit": 157,
+      "harvested": 76
+    },
+    {
+      "folder": "neuro",
+      "status": "tier1_full",
+      "total_lit": 332,
+      "harvested": 332
+    },
+    {
+      "folder": "nextflow",
+      "status": "tier1_full",
+      "total_lit": 7,
+      "harvested": 7
+    },
+    {
+      "folder": "nf",
+      "status": "tier1_full",
+      "total_lit": 2,
+      "harvested": 2
+    },
+    {
+      "folder": "norsk",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "notebooks",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "packages",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "phylogeny",
+      "status": "tier1_full",
+      "total_lit": 47,
+      "harvested": 47
+    },
+    {
+      "folder": "probability",
+      "status": "tier2_filtered",
+      "total_lit": 21,
+      "harvested": 0
+    },
+    {
+      "folder": "protParam",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "proteogenomics",
+      "status": "tier1_full",
+      "total_lit": 96,
+      "harvested": 96
+    },
+    {
+      "folder": "proteomics",
+      "status": "tier1_full",
+      "total_lit": 163,
+      "harvested": 163
+    },
+    {
+      "folder": "public-html-ani",
+      "status": "tier2_filtered",
+      "total_lit": 3,
+      "harvested": 0
+    },
+    {
+      "folder": "quarto",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "rawread",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "reAnalysis",
+      "status": "tier1_full",
+      "total_lit": 1,
+      "harvested": 1
+    },
+    {
+      "folder": "regression",
+      "status": "tier2_filtered",
+      "total_lit": 48,
+      "harvested": 5
+    },
+    {
+      "folder": "reproduce",
+      "status": "tier1_full",
+      "total_lit": 5,
+      "harvested": 5
+    },
+    {
+      "folder": "rust",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "sample",
+      "status": "tier1_full",
+      "total_lit": 13,
+      "harvested": 13
+    },
+    {
+      "folder": "scripts",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "sim4db-r1896",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "simile",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "simple-neural-network",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "single-parameter-fit",
+      "status": "tier2_filtered",
+      "total_lit": 1,
+      "harvested": 0
+    },
+    {
+      "folder": "singleCell",
+      "status": "tier1_full",
+      "total_lit": 357,
+      "harvested": 357
+    },
+    {
+      "folder": "symptom-diversity",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "thermo-wasm-local-test",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "tools",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "transcriptomics",
+      "status": "tier1_full",
+      "total_lit": 67,
+      "harvested": 67
+    },
+    {
+      "folder": "trove",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "twotone",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "uTube",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "uyar_et_al_multiomics_deeplearning",
+      "status": "no_html_pdf",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "variants",
+      "status": "excluded_or_already_integrated",
+      "total_lit": 0,
+      "harvested": 0
+    },
+    {
+      "folder": "visualize",
+      "status": "tier2_filtered",
+      "total_lit": 66,
+      "harvested": 9
+    },
+    {
+      "folder": "wasm",
+      "status": "tier2_filtered",
+      "total_lit": 12,
+      "harvested": 0
+    }
+  ],
+  "full_gd_pass": {
+    "uncataloged_docs_scanned": 5121,
+    "newly_harvested_relevant": 3677,
+    "total_combined_records": 10369,
+    "by_corpus": {
+      "Biostats, Causal & BioAI": 2100,
+      "GWAS": 1,
+      "ML, DL & Foundation AI": 1345,
+      "Medicine": 1,
+      "Neuro, Immuno & Bio": 81,
+      "Oncology": 5,
+      "Pathology": 1,
+      "Proteomics & MS": 55,
+      "Single-Cell & Omics": 12,
+      "variants": 76
+    },
+    "by_ext": {
+      ".pdf": 351,
+      ".html": 2607,
+      ".txt": 83,
+      ".md": 91,
+      ".ipynb": 379,
+      ".rmd": 30,
+      ".gdoc": 3,
+      ".htm": 129,
+      ".docx": 2,
+      ".pptx": 2
+    },
+    "top_folders": {
+      "LLM": 650,
+      "Statistics": 350,
+      "Colab Notebooks": 247,
+      "causal": 208,
+      "DL": 208,
+      "MCP": 170,
+      "hpc": 156,
+      "ML": 121,
+      "bayes": 117,
+      "probability": 116,
+      "network": 81,
+      "variants": 76,
+      "corona": 73,
+      "DashBoard": 71,
+      "Optimization": 57,
+      "CICD": 50,
+      "proteogenomics": 46,
+      "Social": 44,
+      "notebooks": 43,
+      "regression": 43,
+      "ExplainAI": 39,
+      "WGCNA": 34,
+      "scripts": 34,
+      "TFP": 32,
+      "math": 29,
+      "Atlas": 26,
+      "visualize": 26,
+      "EDA": 25,
+      "Diffusion": 25,
+      "Physics": 19,
+      "R": 19,
+      "SiB-R": 19,
+      "GNN": 19,
+      "Computing": 17,
+      "Time": 17,
+      "GSoC": 15,
+      "cluster": 15,
+      "Matrix": 14,
+      "ISLR": 14,
+      "Algo": 13,
+      "GD_Root": 13,
+      "Economics": 11,
+      "mhcquant": 11,
+      "Philosophy": 10,
+      "Topology": 10,
+      "BioDataML": 10,
+      "Notes": 9,
+      "Anamoly": 8,
+      "Peptidome": 8,
+      "Copilot": 7,
+      "Graph": 7,
+      "NLP": 7,
+      "Outlier": 7,
+      "single-parameter-fit": 7,
+      "trove": 7,
+      "epidemiology": 7,
+      "Algebra": 6,
+      "FreeEnergy": 6,
+      "Python": 6,
+      "autoML": 6
+    }
+  },
+  "final_completeness_sweep": {
+    "remaining_docs_scanned": 1564,
+    "newly_added_records": 544,
+    "final_total_records": 10913,
+    "valid_years_count": 5687
+  }
+}

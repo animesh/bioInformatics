@@ -1,0 +1,1179 @@
+{
+  "timestamp_utc": "2026-12-09T07:34:38.635052+00:00",
+  "root": "C:\\Users\\animeshs\\GD\\GWAS",
+  "total_moves": 195,
+  "files_moved": 100,
+  "paired_asset_dirs_moved": 95,
+  "moves": [
+    {
+      "kind": "file",
+      "id": "GWAS-0001",
+      "old_rel_path": "(1) Looking back at a failed drug pipeline through the lens of human genetics.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/(1) Looking back at a failed drug pipeline through the lens of human genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0001",
+      "old_rel_path": "(1) Looking back at a failed drug pipeline through the lens of human genetics_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/(1) Looking back at a failed drug pipeline through the lens of human genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0002",
+      "old_rel_path": "(1) Null mutations in interferon genes in Polynesia.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/(1) Null mutations in interferon genes in Polynesia.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0002",
+      "old_rel_path": "(1) Null mutations in interferon genes in Polynesia_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/(1) Null mutations in interferon genes in Polynesia_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0003",
+      "old_rel_path": "(1) Validating the world’s most powerful genetic predictor of cognitive ability.html",
+      "new_rel_path": "polygenic_scores_screening/(1) Validating the world’s most powerful genetic predictor of cognitive ability.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0003",
+      "old_rel_path": "(1) Validating the world’s most powerful genetic predictor of cognitive ability_files",
+      "new_rel_path": "polygenic_scores_screening/(1) Validating the world’s most powerful genetic predictor of cognitive ability_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0004",
+      "old_rel_path": "(2) A receptor meets its ligand through human genetics.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/(2) A receptor meets its ligand through human genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0004",
+      "old_rel_path": "(2) A receptor meets its ligand through human genetics_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/(2) A receptor meets its ligand through human genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0005",
+      "old_rel_path": "6889fce86b0b9878ee9a8182_Moore et al. (2025).pdf",
+      "new_rel_path": "polygenic_scores_screening/6889fce86b0b9878ee9a8182_Moore et al. (2025).pdf"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0006",
+      "old_rel_path": "A biobank-scale test of marginal epistasis reveals genome-wide signals of polygenic interaction effects _ Nature Genetics.html",
+      "new_rel_path": "polygenic_scores_screening/A biobank-scale test of marginal epistasis reveals genome-wide signals of polygenic interaction effects _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0006",
+      "old_rel_path": "A biobank-scale test of marginal epistasis reveals genome-wide signals of polygenic interaction effects _ Nature Genetics_files",
+      "new_rel_path": "polygenic_scores_screening/A biobank-scale test of marginal epistasis reveals genome-wide signals of polygenic interaction effects _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0007",
+      "old_rel_path": "A founder population fills the gap in psychiatric genetics.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/A founder population fills the gap in psychiatric genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0007",
+      "old_rel_path": "A founder population fills the gap in psychiatric genetics_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/A founder population fills the gap in psychiatric genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0008",
+      "old_rel_path": "A genetic mapping animation in R _ R-bloggers.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/A genetic mapping animation in R _ R-bloggers.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0008",
+      "old_rel_path": "A genetic mapping animation in R _ R-bloggers_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/A genetic mapping animation in R _ R-bloggers_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0009",
+      "old_rel_path": "A genome-wide association study of mass spectrometry proteomics using a nanoparticle enrichment platform _ Nature Genetics.html",
+      "new_rel_path": "mendelian_randomization_qtls/A genome-wide association study of mass spectrometry proteomics using a nanoparticle enrichment platform _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0009",
+      "old_rel_path": "A genome-wide association study of mass spectrometry proteomics using a nanoparticle enrichment platform _ Nature Genetics_files",
+      "new_rel_path": "mendelian_randomization_qtls/A genome-wide association study of mass spectrometry proteomics using a nanoparticle enrichment platform _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0010",
+      "old_rel_path": "AMS - Researcher Home.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/AMS - Researcher Home.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0010",
+      "old_rel_path": "AMS - Researcher Home_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/AMS - Researcher Home_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0011",
+      "old_rel_path": "Adjusting for common variant polygenic scores improves yield in rare variant association analyses _ Nature Genetics.html",
+      "new_rel_path": "polygenic_scores_screening/Adjusting for common variant polygenic scores improves yield in rare variant association analyses _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0011",
+      "old_rel_path": "Adjusting for common variant polygenic scores improves yield in rare variant association analyses _ Nature Genetics_files",
+      "new_rel_path": "polygenic_scores_screening/Adjusting for common variant polygenic scores improves yield in rare variant association analyses _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0012",
+      "old_rel_path": "AdmixR.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/AdmixR.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0012",
+      "old_rel_path": "AdmixR_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/AdmixR_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0013",
+      "old_rel_path": "AlleleShift.pdf",
+      "new_rel_path": "gwas_methods_statistical_genetics/AlleleShift.pdf"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0014",
+      "old_rel_path": "Altered blood gene expression in the obesity-related type 2 diabetes cluster may be causally involved in lipid metabolism_ a Mendelian randomisation study _ SpringerLink.html",
+      "new_rel_path": "mendelian_randomization_qtls/Altered blood gene expression in the obesity-related type 2 diabetes cluster may be causally involved in lipid metabolism_ a Mendelian randomisation study _ SpringerLink.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0014",
+      "old_rel_path": "Altered blood gene expression in the obesity-related type 2 diabetes cluster may be causally involved in lipid metabolism_ a Mendelian randomisation study _ SpringerLink_files",
+      "new_rel_path": "mendelian_randomization_qtls/Altered blood gene expression in the obesity-related type 2 diabetes cluster may be causally involved in lipid metabolism_ a Mendelian randomisation study _ SpringerLink_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0015",
+      "old_rel_path": "An Owner's Guide to the Human Genome.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/An Owner's Guide to the Human Genome.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0015",
+      "old_rel_path": "An Owner's Guide to the Human Genome_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/An Owner's Guide to the Human Genome_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0016",
+      "old_rel_path": "An atlas of genetic scores to predict multi-omic traits _ bioRxiv.html",
+      "new_rel_path": "mendelian_randomization_qtls/An atlas of genetic scores to predict multi-omic traits _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0016",
+      "old_rel_path": "An atlas of genetic scores to predict multi-omic traits _ bioRxiv_files",
+      "new_rel_path": "mendelian_randomization_qtls/An atlas of genetic scores to predict multi-omic traits _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0017",
+      "old_rel_path": "An effector index to predict target genes at GWAS loci _ SpringerLink.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/An effector index to predict target genes at GWAS loci _ SpringerLink.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0017",
+      "old_rel_path": "An effector index to predict target genes at GWAS loci _ SpringerLink_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/An effector index to predict target genes at GWAS loci _ SpringerLink_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0018",
+      "old_rel_path": "BIMSBbioinfo_compgen_course_2025_module3_ Compgen Course 2025, Module 3 Course Material, Multi-omics integration using deep learning.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/BIMSBbioinfo_compgen_course_2025_module3_ Compgen Course 2025, Module 3 Course Material, Multi-omics integration using deep learning.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0018",
+      "old_rel_path": "BIMSBbioinfo_compgen_course_2025_module3_ Compgen Course 2025, Module 3 Course Material, Multi-omics integration using deep learning_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/BIMSBbioinfo_compgen_course_2025_module3_ Compgen Course 2025, Module 3 Course Material, Multi-omics integration using deep learning_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0019",
+      "old_rel_path": "Building Better Scores For Embryo Screening - Herasight.html",
+      "new_rel_path": "polygenic_scores_screening/Building Better Scores For Embryo Screening - Herasight.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0019",
+      "old_rel_path": "Building Better Scores For Embryo Screening - Herasight_files",
+      "new_rel_path": "polygenic_scores_screening/Building Better Scores For Embryo Screening - Herasight_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0020",
+      "old_rel_path": "CPP_behaviorgen.pdf",
+      "new_rel_path": "polygenic_scores_screening/CPP_behaviorgen.pdf"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0021",
+      "old_rel_path": "CanRisk Tool – A web interface for the prediction of breast and ovarian cancer risk and the likelihood of carrying genetic pathogenic variants - PMC.html",
+      "new_rel_path": "polygenic_scores_screening/CanRisk Tool – A web interface for the prediction of breast and ovarian cancer risk and the likelihood of carrying genetic pathogenic variants - PMC.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0021",
+      "old_rel_path": "CanRisk Tool – A web interface for the prediction of breast and ovarian cancer risk and the likelihood of carrying genetic pathogenic variants - PMC_files",
+      "new_rel_path": "polygenic_scores_screening/CanRisk Tool – A web interface for the prediction of breast and ovarian cancer risk and the likelihood of carrying genetic pathogenic variants - PMC_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0022",
+      "old_rel_path": "Convergence of coronary artery disease genes onto endothelial cell programs _ Nature.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Convergence of coronary artery disease genes onto endothelial cell programs _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0022",
+      "old_rel_path": "Convergence of coronary artery disease genes onto endothelial cell programs _ Nature_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Convergence of coronary artery disease genes onto endothelial cell programs _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0023",
+      "old_rel_path": "DNA language models are powerful zero-shot predictors of genome-wide variant effects _ bioRxiv.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/DNA language models are powerful zero-shot predictors of genome-wide variant effects _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0023",
+      "old_rel_path": "DNA language models are powerful zero-shot predictors of genome-wide variant effects _ bioRxiv_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/DNA language models are powerful zero-shot predictors of genome-wide variant effects _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0024",
+      "old_rel_path": "De-risking drugs using genetics - by Veera M. Rajagopal.html",
+      "new_rel_path": "mendelian_randomization_qtls/De-risking drugs using genetics - by Veera M. Rajagopal.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0024",
+      "old_rel_path": "De-risking drugs using genetics - by Veera M. Rajagopal_files",
+      "new_rel_path": "mendelian_randomization_qtls/De-risking drugs using genetics - by Veera M. Rajagopal_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0025",
+      "old_rel_path": "DeepNull models non-linear covariate effects to improve phenotypic prediction and association power _ Nature Communications.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/DeepNull models non-linear covariate effects to improve phenotypic prediction and association power _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0025",
+      "old_rel_path": "DeepNull models non-linear covariate effects to improve phenotypic prediction and association power _ Nature Communications_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/DeepNull models non-linear covariate effects to improve phenotypic prediction and association power _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0026",
+      "old_rel_path": "DeepVasc-Lab_3-step_sceQTLMR.html",
+      "new_rel_path": "mendelian_randomization_qtls/DeepVasc-Lab_3-step_sceQTLMR.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0026",
+      "old_rel_path": "DeepVasc-Lab_3-step_sceQTLMR_files",
+      "new_rel_path": "mendelian_randomization_qtls/DeepVasc-Lab_3-step_sceQTLMR_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0027",
+      "old_rel_path": "Depression pathophysiology, risk prediction of recurrence and comorbid psychiatric disorders using genome-wide analyses _ Nature Medicine.html",
+      "new_rel_path": "polygenic_scores_screening/Depression pathophysiology, risk prediction of recurrence and comorbid psychiatric disorders using genome-wide analyses _ Nature Medicine.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0027",
+      "old_rel_path": "Depression pathophysiology, risk prediction of recurrence and comorbid psychiatric disorders using genome-wide analyses _ Nature Medicine_files",
+      "new_rel_path": "polygenic_scores_screening/Depression pathophysiology, risk prediction of recurrence and comorbid psychiatric disorders using genome-wide analyses _ Nature Medicine_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0028",
+      "old_rel_path": "Design and model choices shape inference of age-varying genetic effects on complex traits _ medRxiv.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Design and model choices shape inference of age-varying genetic effects on complex traits _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0028",
+      "old_rel_path": "Design and model choices shape inference of age-varying genetic effects on complex traits _ medRxiv_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Design and model choices shape inference of age-varying genetic effects on complex traits _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0029",
+      "old_rel_path": "Discovery and implications of polygenicity of common diseases.html",
+      "new_rel_path": "polygenic_scores_screening/Discovery and implications of polygenicity of common diseases.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0029",
+      "old_rel_path": "Discovery and implications of polygenicity of common diseases_files",
+      "new_rel_path": "polygenic_scores_screening/Discovery and implications of polygenicity of common diseases_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0030",
+      "old_rel_path": "Discovery of a new obesity gene--Bassoon.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Discovery of a new obesity gene--Bassoon.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0030",
+      "old_rel_path": "Discovery of a new obesity gene--Bassoon_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Discovery of a new obesity gene--Bassoon_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0031",
+      "old_rel_path": "Diverticular disease genome-wide association meta-analysis identifies 257 novel loci, implicates structure and motility _ medRxiv.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Diverticular disease genome-wide association meta-analysis identifies 257 novel loci, implicates structure and motility _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0031",
+      "old_rel_path": "Diverticular disease genome-wide association meta-analysis identifies 257 novel loci, implicates structure and motility _ medRxiv_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Diverticular disease genome-wide association meta-analysis identifies 257 novel loci, implicates structure and motility _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0032",
+      "old_rel_path": "Does genetic evidence really increase drug success by 2-3×_.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Does genetic evidence really increase drug success by 2-3×_.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0032",
+      "old_rel_path": "Does genetic evidence really increase drug success by 2-3×__files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Does genetic evidence really increase drug success by 2-3×__files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0033",
+      "old_rel_path": "Efficient count-based models improve power and robustness for large-scale single-cell eQTL mapping _ medRxiv.html",
+      "new_rel_path": "mendelian_randomization_qtls/Efficient count-based models improve power and robustness for large-scale single-cell eQTL mapping _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0033",
+      "old_rel_path": "Efficient count-based models improve power and robustness for large-scale single-cell eQTL mapping _ medRxiv_files",
+      "new_rel_path": "mendelian_randomization_qtls/Efficient count-based models improve power and robustness for large-scale single-cell eQTL mapping _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0034",
+      "old_rel_path": "Exome sequencing and analysis of 454,787 UK Biobank participants _ Nature.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Exome sequencing and analysis of 454,787 UK Biobank participants _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0034",
+      "old_rel_path": "Exome sequencing and analysis of 454,787 UK Biobank participants _ Nature_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Exome sequencing and analysis of 454,787 UK Biobank participants _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0035",
+      "old_rel_path": "Exploiting the mediating role of the metabolome to unravel transcript-to-phenotype associations _ eLife.html",
+      "new_rel_path": "mendelian_randomization_qtls/Exploiting the mediating role of the metabolome to unravel transcript-to-phenotype associations _ eLife.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0035",
+      "old_rel_path": "Exploiting the mediating role of the metabolome to unravel transcript-to-phenotype associations _ eLife_files",
+      "new_rel_path": "mendelian_randomization_qtls/Exploiting the mediating role of the metabolome to unravel transcript-to-phenotype associations _ eLife_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0036",
+      "old_rel_path": "Exploring the gut DNA virome in fecal immunochemical test stool samples reveals associations with lifestyle in a large population-based study _ Nature Communications.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Exploring the gut DNA virome in fecal immunochemical test stool samples reveals associations with lifestyle in a large population-based study _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0036",
+      "old_rel_path": "Exploring the gut DNA virome in fecal immunochemical test stool samples reveals associations with lifestyle in a large population-based study _ Nature Communications_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Exploring the gut DNA virome in fecal immunochemical test stool samples reveals associations with lifestyle in a large population-based study _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0037",
+      "old_rel_path": "Extremely sparse models of linkage disequilibrium in ancestrally diverse association studies _ Nature Genetics.html",
+      "new_rel_path": "polygenic_scores_screening/Extremely sparse models of linkage disequilibrium in ancestrally diverse association studies _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0037",
+      "old_rel_path": "Extremely sparse models of linkage disequilibrium in ancestrally diverse association studies _ Nature Genetics_files",
+      "new_rel_path": "polygenic_scores_screening/Extremely sparse models of linkage disequilibrium in ancestrally diverse association studies _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0038",
+      "old_rel_path": "Family-based genome-wide association study designs for increased power and robustness _ Nature Genetics.html",
+      "new_rel_path": "polygenic_scores_screening/Family-based genome-wide association study designs for increased power and robustness _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0038",
+      "old_rel_path": "Family-based genome-wide association study designs for increased power and robustness _ Nature Genetics_files",
+      "new_rel_path": "polygenic_scores_screening/Family-based genome-wide association study designs for increased power and robustness _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0039",
+      "old_rel_path": "GENCODE_ reference annotation for the human and mouse genomes in 2023 _ Nucleic Acids Research _ Oxford Academic.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/GENCODE_ reference annotation for the human and mouse genomes in 2023 _ Nucleic Acids Research _ Oxford Academic.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0039",
+      "old_rel_path": "GENCODE_ reference annotation for the human and mouse genomes in 2023 _ Nucleic Acids Research _ Oxford Academic_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/GENCODE_ reference annotation for the human and mouse genomes in 2023 _ Nucleic Acids Research _ Oxford Academic_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0040",
+      "old_rel_path": "GWAS for behavioral traits in golden retrievers identifies genes implicated in human temperament, mental health, and cognition _ PNAS.html",
+      "new_rel_path": "polygenic_scores_screening/GWAS for behavioral traits in golden retrievers identifies genes implicated in human temperament, mental health, and cognition _ PNAS.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0040",
+      "old_rel_path": "GWAS for behavioral traits in golden retrievers identifies genes implicated in human temperament, mental health, and cognition _ PNAS_files",
+      "new_rel_path": "polygenic_scores_screening/GWAS for behavioral traits in golden retrievers identifies genes implicated in human temperament, mental health, and cognition _ PNAS_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0041",
+      "old_rel_path": "GWAS-data-Analysis_gwas_analysis_pipeline.sh at main · animesh_GWAS-data-Analysis.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/GWAS-data-Analysis_gwas_analysis_pipeline.sh at main · animesh_GWAS-data-Analysis.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0041",
+      "old_rel_path": "GWAS-data-Analysis_gwas_analysis_pipeline.sh at main · animesh_GWAS-data-Analysis_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/GWAS-data-Analysis_gwas_analysis_pipeline.sh at main · animesh_GWAS-data-Analysis_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0042",
+      "old_rel_path": "Genetic associations with ratios between protein levels detect new pQTLs and reveal protein-protein interactions - ScienceDirect.html",
+      "new_rel_path": "mendelian_randomization_qtls/Genetic associations with ratios between protein levels detect new pQTLs and reveal protein-protein interactions - ScienceDirect.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0042",
+      "old_rel_path": "Genetic associations with ratios between protein levels detect new pQTLs and reveal protein-protein interactions - ScienceDirect_files",
+      "new_rel_path": "mendelian_randomization_qtls/Genetic associations with ratios between protein levels detect new pQTLs and reveal protein-protein interactions - ScienceDirect_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0043",
+      "old_rel_path": "Gene–environment correlations across geographic regions affect genome-wide association studies _ Nature Genetics.html",
+      "new_rel_path": "polygenic_scores_screening/Gene–environment correlations across geographic regions affect genome-wide association studies _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0043",
+      "old_rel_path": "Gene–environment correlations across geographic regions affect genome-wide association studies _ Nature Genetics_files",
+      "new_rel_path": "polygenic_scores_screening/Gene–environment correlations across geographic regions affect genome-wide association studies _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0044",
+      "old_rel_path": "Genome-wide association studies _ Nature Reviews Methods Primers.html",
+      "new_rel_path": "polygenic_scores_screening/Genome-wide association studies _ Nature Reviews Methods Primers.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0044",
+      "old_rel_path": "Genome-wide association studies _ Nature Reviews Methods Primers_files",
+      "new_rel_path": "polygenic_scores_screening/Genome-wide association studies _ Nature Reviews Methods Primers_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0045",
+      "old_rel_path": "Genome-wide association studies of polygenic risk score-derived phenotypes may lead to inflated false positive rates _ Scientific Reports.html",
+      "new_rel_path": "polygenic_scores_screening/Genome-wide association studies of polygenic risk score-derived phenotypes may lead to inflated false positive rates _ Scientific Reports.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0045",
+      "old_rel_path": "Genome-wide association studies of polygenic risk score-derived phenotypes may lead to inflated false positive rates _ Scientific Reports_files",
+      "new_rel_path": "polygenic_scores_screening/Genome-wide association studies of polygenic risk score-derived phenotypes may lead to inflated false positive rates _ Scientific Reports_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0046",
+      "old_rel_path": "Genome-wide association study reveals mechanisms underlying dilated cardiomyopathy and myocardial resilience _ Nature Genetics.html",
+      "new_rel_path": "polygenic_scores_screening/Genome-wide association study reveals mechanisms underlying dilated cardiomyopathy and myocardial resilience _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0046",
+      "old_rel_path": "Genome-wide association study reveals mechanisms underlying dilated cardiomyopathy and myocardial resilience _ Nature Genetics_files",
+      "new_rel_path": "polygenic_scores_screening/Genome-wide association study reveals mechanisms underlying dilated cardiomyopathy and myocardial resilience _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0047",
+      "old_rel_path": "Genome-wide atlas of lncRNAs in Mucorales reveals conserved regulators essential for fungal viability and development - ScienceDirect.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Genome-wide atlas of lncRNAs in Mucorales reveals conserved regulators essential for fungal viability and development - ScienceDirect.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0047",
+      "old_rel_path": "Genome-wide atlas of lncRNAs in Mucorales reveals conserved regulators essential for fungal viability and development - ScienceDirect_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Genome-wide atlas of lncRNAs in Mucorales reveals conserved regulators essential for fungal viability and development - ScienceDirect_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0048",
+      "old_rel_path": "Get started with the igoR package.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Get started with the igoR package.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0048",
+      "old_rel_path": "Get started with the igoR package_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Get started with the igoR package_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0049",
+      "old_rel_path": "GitHub - greenelab_phenoplier_ PhenoPLIER.html",
+      "new_rel_path": "mendelian_randomization_qtls/GitHub - greenelab_phenoplier_ PhenoPLIER.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0049",
+      "old_rel_path": "GitHub - greenelab_phenoplier_ PhenoPLIER_files",
+      "new_rel_path": "mendelian_randomization_qtls/GitHub - greenelab_phenoplier_ PhenoPLIER_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0050",
+      "old_rel_path": "Herasight _ Advanced Genetic Screening.html",
+      "new_rel_path": "polygenic_scores_screening/Herasight _ Advanced Genetic Screening.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0050",
+      "old_rel_path": "Herasight _ Advanced Genetic Screening_files",
+      "new_rel_path": "polygenic_scores_screening/Herasight _ Advanced Genetic Screening_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0051",
+      "old_rel_path": "How To Perform Genome-Wide Association Analysis (GWAS) For Absolute Beginners_ From Raw Variants to Disease-Associated Loci Using PLINK - NGS Learning Hub.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/How To Perform Genome-Wide Association Analysis (GWAS) For Absolute Beginners_ From Raw Variants to Disease-Associated Loci Using PLINK - NGS Learning Hub.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0051",
+      "old_rel_path": "How To Perform Genome-Wide Association Analysis (GWAS) For Absolute Beginners_ From Raw Variants to Disease-Associated Loci Using PLINK - NGS Learning Hub_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/How To Perform Genome-Wide Association Analysis (GWAS) For Absolute Beginners_ From Raw Variants to Disease-Associated Loci Using PLINK - NGS Learning Hub_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0052",
+      "old_rel_path": "Identification of a Core Module for Bone Mineral Density through the Integration of a Co-expression Network and GWAS Data_ Cell Reports.html",
+      "new_rel_path": "mendelian_randomization_qtls/Identification of a Core Module for Bone Mineral Density through the Integration of a Co-expression Network and GWAS Data_ Cell Reports.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0052",
+      "old_rel_path": "Identification of a Core Module for Bone Mineral Density through the Integration of a Co-expression Network and GWAS Data_ Cell Reports_files",
+      "new_rel_path": "mendelian_randomization_qtls/Identification of a Core Module for Bone Mineral Density through the Integration of a Co-expression Network and GWAS Data_ Cell Reports_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0053",
+      "old_rel_path": "Identifying proteomic risk factors for cancer using prospective and exome analyses of 1463 circulating proteins and risk of 19 cancers in the UK Biobank _ Nature Communications.html",
+      "new_rel_path": "polygenic_scores_screening/Identifying proteomic risk factors for cancer using prospective and exome analyses of 1463 circulating proteins and risk of 19 cancers in the UK Biobank _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0053",
+      "old_rel_path": "Identifying proteomic risk factors for cancer using prospective and exome analyses of 1463 circulating proteins and risk of 19 cancers in the UK Biobank _ Nature Communications_files",
+      "new_rel_path": "polygenic_scores_screening/Identifying proteomic risk factors for cancer using prospective and exome analyses of 1463 circulating proteins and risk of 19 cancers in the UK Biobank _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0054",
+      "old_rel_path": "Improving reporting standards for polygenic scores in risk prediction studies _ Nature.html",
+      "new_rel_path": "polygenic_scores_screening/Improving reporting standards for polygenic scores in risk prediction studies _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0054",
+      "old_rel_path": "Improving reporting standards for polygenic scores in risk prediction studies _ Nature_files",
+      "new_rel_path": "polygenic_scores_screening/Improving reporting standards for polygenic scores in risk prediction studies _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0055",
+      "old_rel_path": "ImputePGTA - Herasight.html",
+      "new_rel_path": "polygenic_scores_screening/ImputePGTA - Herasight.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0055",
+      "old_rel_path": "ImputePGTA - Herasight_files",
+      "new_rel_path": "polygenic_scores_screening/ImputePGTA - Herasight_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0056",
+      "old_rel_path": "Integration of whole genome sequencing into a healthcare setting_ high diagnostic rates across multiple clinical entities in 3219 rare disease patients _ Genome Medicine _ Full Text.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Integration of whole genome sequencing into a healthcare setting_ high diagnostic rates across multiple clinical entities in 3219 rare disease patients _ Genome Medicine _ Full Text.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0056",
+      "old_rel_path": "Integration of whole genome sequencing into a healthcare setting_ high diagnostic rates across multiple clinical entities in 3219 rare disease patients _ Genome Medicine _ Full Text_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Integration of whole genome sequencing into a healthcare setting_ high diagnostic rates across multiple clinical entities in 3219 rare disease patients _ Genome Medicine _ Full Text_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0057",
+      "old_rel_path": "Longitudinal modelling reveals widespread non-additive genetic effects underlying developmental plasticity _ bioRxiv.html",
+      "new_rel_path": "polygenic_scores_screening/Longitudinal modelling reveals widespread non-additive genetic effects underlying developmental plasticity _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0057",
+      "old_rel_path": "Longitudinal modelling reveals widespread non-additive genetic effects underlying developmental plasticity _ bioRxiv_files",
+      "new_rel_path": "polygenic_scores_screening/Longitudinal modelling reveals widespread non-additive genetic effects underlying developmental plasticity _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0058",
+      "old_rel_path": "MRLocus - Mendelian Randomization per locus • mrlocus.html",
+      "new_rel_path": "mendelian_randomization_qtls/MRLocus - Mendelian Randomization per locus • mrlocus.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0058",
+      "old_rel_path": "MRLocus - Mendelian Randomization per locus • mrlocus_files",
+      "new_rel_path": "mendelian_randomization_qtls/MRLocus - Mendelian Randomization per locus • mrlocus_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0059",
+      "old_rel_path": "Mathematical bounds on r2 and the effect size in case-control genome-wide association studies _ bioRxiv.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Mathematical bounds on r2 and the effect size in case-control genome-wide association studies _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0059",
+      "old_rel_path": "Mathematical bounds on r2 and the effect size in case-control genome-wide association studies _ bioRxiv_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Mathematical bounds on r2 and the effect size in case-control genome-wide association studies _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0060",
+      "old_rel_path": "Methods for detecting “missing” dimensions in genetic covariance matrices _ bioRxiv.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Methods for detecting “missing” dimensions in genetic covariance matrices _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0060",
+      "old_rel_path": "Methods for detecting “missing” dimensions in genetic covariance matrices _ bioRxiv_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Methods for detecting “missing” dimensions in genetic covariance matrices _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0061",
+      "old_rel_path": "Multi-response Mendelian randomization_ Identification of shared and distinct exposures for multimorbidity and multiple related disease outcomes _ bioRxiv.html",
+      "new_rel_path": "mendelian_randomization_qtls/Multi-response Mendelian randomization_ Identification of shared and distinct exposures for multimorbidity and multiple related disease outcomes _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0061",
+      "old_rel_path": "Multi-response Mendelian randomization_ Identification of shared and distinct exposures for multimorbidity and multiple related disease outcomes _ bioRxiv_files",
+      "new_rel_path": "mendelian_randomization_qtls/Multi-response Mendelian randomization_ Identification of shared and distinct exposures for multimorbidity and multiple related disease outcomes _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0062",
+      "old_rel_path": "Multi-trait discovery and fine-mapping of lipid loci in 125,000 individuals of African ancestry _ Nature Communications.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Multi-trait discovery and fine-mapping of lipid loci in 125,000 individuals of African ancestry _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0062",
+      "old_rel_path": "Multi-trait discovery and fine-mapping of lipid loci in 125,000 individuals of African ancestry _ Nature Communications_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Multi-trait discovery and fine-mapping of lipid loci in 125,000 individuals of African ancestry _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0063",
+      "old_rel_path": "Neuropsychiatric polygenic scores are weak predictors of professional categories _ Nature Human Behaviour.html",
+      "new_rel_path": "polygenic_scores_screening/Neuropsychiatric polygenic scores are weak predictors of professional categories _ Nature Human Behaviour.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0063",
+      "old_rel_path": "Neuropsychiatric polygenic scores are weak predictors of professional categories _ Nature Human Behaviour_files",
+      "new_rel_path": "polygenic_scores_screening/Neuropsychiatric polygenic scores are weak predictors of professional categories _ Nature Human Behaviour_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0064",
+      "old_rel_path": "New insights into the genetic etiology of 57 essential and non-essential trace elements in humans _ medRxiv.html",
+      "new_rel_path": "mendelian_randomization_qtls/New insights into the genetic etiology of 57 essential and non-essential trace elements in humans _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0064",
+      "old_rel_path": "New insights into the genetic etiology of 57 essential and non-essential trace elements in humans _ medRxiv_files",
+      "new_rel_path": "mendelian_randomization_qtls/New insights into the genetic etiology of 57 essential and non-essential trace elements in humans _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0065",
+      "old_rel_path": "Pan-cancer analysis of longitudinal metastatic tumors reveals genomic alterations and immune landscape dynamics associated with pembrolizumab sensitivity _ Nature Communications.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Pan-cancer analysis of longitudinal metastatic tumors reveals genomic alterations and immune landscape dynamics associated with pembrolizumab sensitivity _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0065",
+      "old_rel_path": "Pan-cancer analysis of longitudinal metastatic tumors reveals genomic alterations and immune landscape dynamics associated with pembrolizumab sensitivity _ Nature Communications_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Pan-cancer analysis of longitudinal metastatic tumors reveals genomic alterations and immune landscape dynamics associated with pembrolizumab sensitivity _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0066",
+      "old_rel_path": "Partitioning gene-mediated disease heritability without eQTLs - PubMed.html",
+      "new_rel_path": "mendelian_randomization_qtls/Partitioning gene-mediated disease heritability without eQTLs - PubMed.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0066",
+      "old_rel_path": "Partitioning gene-mediated disease heritability without eQTLs - PubMed_files",
+      "new_rel_path": "mendelian_randomization_qtls/Partitioning gene-mediated disease heritability without eQTLs - PubMed_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0067",
+      "old_rel_path": "PheWAS-based clustering of Mendelian Randomisation instruments reveals distinct mechanism-specific causal effects between obesity and educational attainment _ Nature Communications.html",
+      "new_rel_path": "polygenic_scores_screening/PheWAS-based clustering of Mendelian Randomisation instruments reveals distinct mechanism-specific causal effects between obesity and educational attainment _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0067",
+      "old_rel_path": "PheWAS-based clustering of Mendelian Randomisation instruments reveals distinct mechanism-specific causal effects between obesity and educational attainment _ Nature Communications_files",
+      "new_rel_path": "polygenic_scores_screening/PheWAS-based clustering of Mendelian Randomisation instruments reveals distinct mechanism-specific causal effects between obesity and educational attainment _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0068",
+      "old_rel_path": "Polygenic prediction of major depressive disorder and related traits in African ancestries UK Biobank participants. _ medRxiv.html",
+      "new_rel_path": "polygenic_scores_screening/Polygenic prediction of major depressive disorder and related traits in African ancestries UK Biobank participants. _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0068",
+      "old_rel_path": "Polygenic prediction of major depressive disorder and related traits in African ancestries UK Biobank participants. _ medRxiv_files",
+      "new_rel_path": "polygenic_scores_screening/Polygenic prediction of major depressive disorder and related traits in African ancestries UK Biobank participants. _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0069",
+      "old_rel_path": "Polygenic score informed by genome-wide association studies of multiple ancestries and related traits improves risk prediction for coronary artery disease _ medRxiv.html",
+      "new_rel_path": "polygenic_scores_screening/Polygenic score informed by genome-wide association studies of multiple ancestries and related traits improves risk prediction for coronary artery disease _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0069",
+      "old_rel_path": "Polygenic score informed by genome-wide association studies of multiple ancestries and related traits improves risk prediction for coronary artery disease _ medRxiv_files",
+      "new_rel_path": "polygenic_scores_screening/Polygenic score informed by genome-wide association studies of multiple ancestries and related traits improves risk prediction for coronary artery disease _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0070",
+      "old_rel_path": "Polygenic scoring accuracy varies across the genetic ancestry continuum _ Nature.html",
+      "new_rel_path": "polygenic_scores_screening/Polygenic scoring accuracy varies across the genetic ancestry continuum _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0070",
+      "old_rel_path": "Polygenic scoring accuracy varies across the genetic ancestry continuum _ Nature_files",
+      "new_rel_path": "polygenic_scores_screening/Polygenic scoring accuracy varies across the genetic ancestry continuum _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0071",
+      "old_rel_path": "Potential utility of risk stratification for multicancer screening with liquid biopsy tests _ npj Precision Oncology.html",
+      "new_rel_path": "polygenic_scores_screening/Potential utility of risk stratification for multicancer screening with liquid biopsy tests _ npj Precision Oncology.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0071",
+      "old_rel_path": "Potential utility of risk stratification for multicancer screening with liquid biopsy tests _ npj Precision Oncology_files",
+      "new_rel_path": "polygenic_scores_screening/Potential utility of risk stratification for multicancer screening with liquid biopsy tests _ npj Precision Oncology_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0072",
+      "old_rel_path": "Regulation of Myc transcription by an enhancer cluster dedicated to pluripotency and early embryonic expression _ Nature Communications.html",
+      "new_rel_path": "polygenic_scores_screening/Regulation of Myc transcription by an enhancer cluster dedicated to pluripotency and early embryonic expression _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0072",
+      "old_rel_path": "Regulation of Myc transcription by an enhancer cluster dedicated to pluripotency and early embryonic expression _ Nature Communications_files",
+      "new_rel_path": "polygenic_scores_screening/Regulation of Myc transcription by an enhancer cluster dedicated to pluripotency and early embryonic expression _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0073",
+      "old_rel_path": "ScallopOlinkMandelianRand.pdf",
+      "new_rel_path": "mendelian_randomization_qtls/ScallopOlinkMandelianRand.pdf"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0074",
+      "old_rel_path": "Shared genetic architectures of educational attainment in East Asian and European populations _ Nature Human Behaviour.html",
+      "new_rel_path": "polygenic_scores_screening/Shared genetic architectures of educational attainment in East Asian and European populations _ Nature Human Behaviour.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0074",
+      "old_rel_path": "Shared genetic architectures of educational attainment in East Asian and European populations _ Nature Human Behaviour_files",
+      "new_rel_path": "polygenic_scores_screening/Shared genetic architectures of educational attainment in East Asian and European populations _ Nature Human Behaviour_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0075",
+      "old_rel_path": "Small-cohort GWAS discovery with AI over massive functional genomics knowledge graph _ medRxiv.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/Small-cohort GWAS discovery with AI over massive functional genomics knowledge graph _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0075",
+      "old_rel_path": "Small-cohort GWAS discovery with AI over massive functional genomics knowledge graph _ medRxiv_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/Small-cohort GWAS discovery with AI over massive functional genomics knowledge graph _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0076",
+      "old_rel_path": "Summer School on Genetic Epidemiology 2024 in Davos _ Cardio Care.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Summer School on Genetic Epidemiology 2024 in Davos _ Cardio Care.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0076",
+      "old_rel_path": "Summer School on Genetic Epidemiology 2024 in Davos _ Cardio Care_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Summer School on Genetic Epidemiology 2024 in Davos _ Cardio Care_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0077",
+      "old_rel_path": "Systematic differences in discovery of genetic effects on gene expression and complex traits _ Nature Genetics.html",
+      "new_rel_path": "mendelian_randomization_qtls/Systematic differences in discovery of genetic effects on gene expression and complex traits _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0077",
+      "old_rel_path": "Systematic differences in discovery of genetic effects on gene expression and complex traits _ Nature Genetics_files",
+      "new_rel_path": "mendelian_randomization_qtls/Systematic differences in discovery of genetic effects on gene expression and complex traits _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0078",
+      "old_rel_path": "The Metabolic Role of MAP3K15_ Genetic and Phenotypic Insights from the 23andMe Research Database and Genetics-Driven Recruitment _ medRxiv.html",
+      "new_rel_path": "polygenic_scores_screening/The Metabolic Role of MAP3K15_ Genetic and Phenotypic Insights from the 23andMe Research Database and Genetics-Driven Recruitment _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0078",
+      "old_rel_path": "The Metabolic Role of MAP3K15_ Genetic and Phenotypic Insights from the 23andMe Research Database and Genetics-Driven Recruitment _ medRxiv_files",
+      "new_rel_path": "polygenic_scores_screening/The Metabolic Role of MAP3K15_ Genetic and Phenotypic Insights from the 23andMe Research Database and Genetics-Driven Recruitment _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0079",
+      "old_rel_path": "The Polygenic Score Catalog as an open database for reproducibility and systematic evaluation _ Nature Genetics.html",
+      "new_rel_path": "polygenic_scores_screening/The Polygenic Score Catalog as an open database for reproducibility and systematic evaluation _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0079",
+      "old_rel_path": "The Polygenic Score Catalog as an open database for reproducibility and systematic evaluation _ Nature Genetics_files",
+      "new_rel_path": "polygenic_scores_screening/The Polygenic Score Catalog as an open database for reproducibility and systematic evaluation _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0080",
+      "old_rel_path": "The genetic architecture of human amygdala volumes and their overlap with common brain disorders _ Translational Psychiatry.html",
+      "new_rel_path": "polygenic_scores_screening/The genetic architecture of human amygdala volumes and their overlap with common brain disorders _ Translational Psychiatry.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0080",
+      "old_rel_path": "The genetic architecture of human amygdala volumes and their overlap with common brain disorders _ Translational Psychiatry_files",
+      "new_rel_path": "polygenic_scores_screening/The genetic architecture of human amygdala volumes and their overlap with common brain disorders _ Translational Psychiatry_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0081",
+      "old_rel_path": "Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases _ Nature Methods.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases _ Nature Methods.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0081",
+      "old_rel_path": "Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases _ Nature Methods_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases _ Nature Methods_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0082",
+      "old_rel_path": "Total genetic contribution assessment across the human genome _ Nature Communications.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Total genetic contribution assessment across the human genome _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0082",
+      "old_rel_path": "Total genetic contribution assessment across the human genome _ Nature Communications_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Total genetic contribution assessment across the human genome _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0083",
+      "old_rel_path": "Trumpet plots_ Visualizing The Relationship Between Allele Frequency And Effect Size In Genetic Association Studies _ medRxiv.html",
+      "new_rel_path": "disease_biobanks_drug_genetics/Trumpet plots_ Visualizing The Relationship Between Allele Frequency And Effect Size In Genetic Association Studies _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0083",
+      "old_rel_path": "Trumpet plots_ Visualizing The Relationship Between Allele Frequency And Effect Size In Genetic Association Studies _ medRxiv_files",
+      "new_rel_path": "disease_biobanks_drug_genetics/Trumpet plots_ Visualizing The Relationship Between Allele Frequency And Effect Size In Genetic Association Studies _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0084",
+      "old_rel_path": "X-19369214-G-A _ gnomAD v4.0.0 _ gnomAD.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/X-19369214-G-A _ gnomAD v4.0.0 _ gnomAD.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0084",
+      "old_rel_path": "X-19369214-G-A _ gnomAD v4.0.0 _ gnomAD_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/X-19369214-G-A _ gnomAD v4.0.0 _ gnomAD_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0085",
+      "old_rel_path": "andrewkern_popGenMachineLearningExamples_ simple examples of using supervised machine learning for population genetics inference.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/andrewkern_popGenMachineLearningExamples_ simple examples of using supervised machine learning for population genetics inference.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0085",
+      "old_rel_path": "andrewkern_popGenMachineLearningExamples_ simple examples of using supervised machine learning for population genetics inference_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/andrewkern_popGenMachineLearningExamples_ simple examples of using supervised machine learning for population genetics inference_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0086",
+      "old_rel_path": "animesh_Introduction_to_GWAS_GAPIT.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_Introduction_to_GWAS_GAPIT.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0086",
+      "old_rel_path": "animesh_Introduction_to_GWAS_GAPIT_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_Introduction_to_GWAS_GAPIT_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0087",
+      "old_rel_path": "animesh_MG2C_ A user-friendly online tool for drawing genetic maps.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_MG2C_ A user-friendly online tool for drawing genetic maps.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0087",
+      "old_rel_path": "animesh_MG2C_ A user-friendly online tool for drawing genetic maps_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_MG2C_ A user-friendly online tool for drawing genetic maps_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0088",
+      "old_rel_path": "animesh_X-Wing_ Cross-population weighting framework to improve genetic risk prediction in ancestrally diverse populations.html",
+      "new_rel_path": "polygenic_scores_screening/animesh_X-Wing_ Cross-population weighting framework to improve genetic risk prediction in ancestrally diverse populations.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0088",
+      "old_rel_path": "animesh_X-Wing_ Cross-population weighting framework to improve genetic risk prediction in ancestrally diverse populations_files",
+      "new_rel_path": "polygenic_scores_screening/animesh_X-Wing_ Cross-population weighting framework to improve genetic risk prediction in ancestrally diverse populations_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0089",
+      "old_rel_path": "animesh_bGWAS_ R package to perform Bayesian Genome-Wide Association Studies.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_bGWAS_ R package to perform Bayesian Genome-Wide Association Studies.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0089",
+      "old_rel_path": "animesh_bGWAS_ R package to perform Bayesian Genome-Wide Association Studies_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_bGWAS_ R package to perform Bayesian Genome-Wide Association Studies_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0090",
+      "old_rel_path": "animesh_lambda_ A python script to compute genomic inflation factor.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_lambda_ A python script to compute genomic inflation factor.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0090",
+      "old_rel_path": "animesh_lambda_ A python script to compute genomic inflation factor_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_lambda_ A python script to compute genomic inflation factor_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0091",
+      "old_rel_path": "animesh_lecture_notes.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_lecture_notes.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0091",
+      "old_rel_path": "animesh_lecture_notes_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_lecture_notes_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0092",
+      "old_rel_path": "animesh_mave_calibration.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_mave_calibration.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0092",
+      "old_rel_path": "animesh_mave_calibration_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/animesh_mave_calibration_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0093",
+      "old_rel_path": "animesh_phenoplier_ PhenoPLIER.html",
+      "new_rel_path": "mendelian_randomization_qtls/animesh_phenoplier_ PhenoPLIER.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0093",
+      "old_rel_path": "animesh_phenoplier_ PhenoPLIER_files",
+      "new_rel_path": "mendelian_randomization_qtls/animesh_phenoplier_ PhenoPLIER_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0094",
+      "old_rel_path": "animesh_pyMVP.html",
+      "new_rel_path": "mendelian_randomization_qtls/animesh_pyMVP.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0094",
+      "old_rel_path": "animesh_pyMVP_files",
+      "new_rel_path": "mendelian_randomization_qtls/animesh_pyMVP_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0095",
+      "old_rel_path": "fauman_EGEA_ Every Gene Ever Annotated in published GWAS.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/fauman_EGEA_ Every Gene Ever Annotated in published GWAS.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0095",
+      "old_rel_path": "fauman_EGEA_ Every Gene Ever Annotated in published GWAS_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/fauman_EGEA_ Every Gene Ever Annotated in published GWAS_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0096",
+      "old_rel_path": "gkichaev_PAINTOR_V3.0_ Fast, integrative fine mapping with functional data.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/gkichaev_PAINTOR_V3.0_ Fast, integrative fine mapping with functional data.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0096",
+      "old_rel_path": "gkichaev_PAINTOR_V3.0_ Fast, integrative fine mapping with functional data_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/gkichaev_PAINTOR_V3.0_ Fast, integrative fine mapping with functional data_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0097",
+      "old_rel_path": "kristen-schneider_stabix.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/kristen-schneider_stabix.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0097",
+      "old_rel_path": "kristen-schneider_stabix_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/kristen-schneider_stabix_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0098",
+      "old_rel_path": "lpipes_AncestralClust_ AncestralClust.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/lpipes_AncestralClust_ AncestralClust.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0098",
+      "old_rel_path": "lpipes_AncestralClust_ AncestralClust_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/lpipes_AncestralClust_ AncestralClust_files"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0099",
+      "old_rel_path": "qc.pdf",
+      "new_rel_path": "polygenic_scores_screening/qc.pdf"
+    },
+    {
+      "kind": "file",
+      "id": "GWAS-0100",
+      "old_rel_path": "sarbal_EffectSize_ Effect size data.html",
+      "new_rel_path": "gwas_methods_statistical_genetics/sarbal_EffectSize_ Effect size data.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "GWAS-0100",
+      "old_rel_path": "sarbal_EffectSize_ Effect size data_files",
+      "new_rel_path": "gwas_methods_statistical_genetics/sarbal_EffectSize_ Effect size data_files"
+    }
+  ]
+}

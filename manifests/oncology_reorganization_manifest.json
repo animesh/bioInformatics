@@ -1,0 +1,1136 @@
+{
+  "timestamp_utc": "2026-12-09T14:44:31.154163+00:00",
+  "root": "C:\\Users\\animeshs\\GD\\Oncology",
+  "total_moves": 161,
+  "files_moved": 79,
+  "paired_asset_dirs_moved": 77,
+  "moves": [
+    {
+      "kind": "file",
+      "id": "ONC-0001",
+      "status": "moved",
+      "old_rel_path": "(5) Cancer Science in On a Tear - by Eric Topol - Ground Truths.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/(5) Cancer Science in On a Tear - by Eric Topol - Ground Truths.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0001",
+      "status": "moved",
+      "old_rel_path": "(5) Cancer Science in On a Tear - by Eric Topol - Ground Truths_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/(5) Cancer Science in On a Tear - by Eric Topol - Ground Truths_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0002",
+      "status": "moved",
+      "old_rel_path": "A functional analysis of 180 cancer cell lines reveals conserved intrinsic metabolic programs _ Molecular Systems Biology.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/A functional analysis of 180 cancer cell lines reveals conserved intrinsic metabolic programs _ Molecular Systems Biology.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0002",
+      "status": "moved",
+      "old_rel_path": "A functional analysis of 180 cancer cell lines reveals conserved intrinsic metabolic programs _ Molecular Systems Biology_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/A functional analysis of 180 cancer cell lines reveals conserved intrinsic metabolic programs _ Molecular Systems Biology_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0003",
+      "status": "moved",
+      "old_rel_path": "A guide to artificial intelligence for cancer researchers _ Nature Reviews Cancer.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/A guide to artificial intelligence for cancer researchers _ Nature Reviews Cancer.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0003",
+      "status": "moved",
+      "old_rel_path": "A guide to artificial intelligence for cancer researchers _ Nature Reviews Cancer_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/A guide to artificial intelligence for cancer researchers _ Nature Reviews Cancer_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0004",
+      "status": "moved",
+      "old_rel_path": "A mechanism for adaptive genome regulation in cancer _ Nature.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/A mechanism for adaptive genome regulation in cancer _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0004",
+      "status": "moved",
+      "old_rel_path": "A mechanism for adaptive genome regulation in cancer _ Nature_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/A mechanism for adaptive genome regulation in cancer _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0005",
+      "status": "moved",
+      "old_rel_path": "AACR Annual Meeting 2026 Itinerary Planner _ Session.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/AACR Annual Meeting 2026 Itinerary Planner _ Session.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0005",
+      "status": "moved",
+      "old_rel_path": "AACR Annual Meeting 2026 Itinerary Planner _ Session_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/AACR Annual Meeting 2026 Itinerary Planner _ Session_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0006",
+      "status": "moved",
+      "old_rel_path": "ASCO_2026_Abstract_Intelligence.html - Claude.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/ASCO_2026_Abstract_Intelligence.html - Claude.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0006",
+      "status": "moved",
+      "old_rel_path": "ASCO_2026_Abstract_Intelligence.html - Claude_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/ASCO_2026_Abstract_Intelligence.html - Claude_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0007",
+      "status": "moved",
+      "old_rel_path": "Additivity predicts the efficacy of most approved combination therapies for advanced cancer _ Nature Cancer.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Additivity predicts the efficacy of most approved combination therapies for advanced cancer _ Nature Cancer.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0007",
+      "status": "moved",
+      "old_rel_path": "Additivity predicts the efficacy of most approved combination therapies for advanced cancer _ Nature Cancer_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Additivity predicts the efficacy of most approved combination therapies for advanced cancer _ Nature Cancer_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0008",
+      "status": "moved",
+      "old_rel_path": "Age distinguishes selection from causation in cancer genomes _ Nature Genetics.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Age distinguishes selection from causation in cancer genomes _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0008",
+      "status": "moved",
+      "old_rel_path": "Age distinguishes selection from causation in cancer genomes _ Nature Genetics_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Age distinguishes selection from causation in cancer genomes _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0009",
+      "status": "moved",
+      "old_rel_path": "Age-associated differences in the cancer molecular landscape - ScienceDirect.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Age-associated differences in the cancer molecular landscape - ScienceDirect.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0009",
+      "status": "moved",
+      "old_rel_path": "Age-associated differences in the cancer molecular landscape - ScienceDirect_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Age-associated differences in the cancer molecular landscape - ScienceDirect_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0010",
+      "status": "moved",
+      "old_rel_path": "An Integrative Model of Cellular States, Plasticity, and Genetics for Glioblastoma - ScienceDirect.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/An Integrative Model of Cellular States, Plasticity, and Genetics for Glioblastoma - ScienceDirect.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0010",
+      "status": "moved",
+      "old_rel_path": "An Integrative Model of Cellular States, Plasticity, and Genetics for Glioblastoma - ScienceDirect_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/An Integrative Model of Cellular States, Plasticity, and Genetics for Glioblastoma - ScienceDirect_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0011",
+      "status": "moved",
+      "old_rel_path": "Anyanasazoldyck_Werba-et-all-PDAC_ effect of chemotherapy on primary PDAC cancer from Werba et all.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Anyanasazoldyck_Werba-et-all-PDAC_ effect of chemotherapy on primary PDAC cancer from Werba et all.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0011",
+      "status": "moved",
+      "old_rel_path": "Anyanasazoldyck_Werba-et-all-PDAC_ effect of chemotherapy on primary PDAC cancer from Werba et all_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Anyanasazoldyck_Werba-et-all-PDAC_ effect of chemotherapy on primary PDAC cancer from Werba et all_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0012",
+      "status": "moved",
+      "old_rel_path": "Building Flexible, Scalable, and Machine Learning-Ready Multimodal Oncology Datasets.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Building Flexible, Scalable, and Machine Learning-Ready Multimodal Oncology Datasets.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0012",
+      "status": "moved",
+      "old_rel_path": "Building Flexible, Scalable, and Machine Learning-Ready Multimodal Oncology Datasets_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Building Flexible, Scalable, and Machine Learning-Ready Multimodal Oncology Datasets_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0013",
+      "status": "moved",
+      "old_rel_path": "CSOgroup_SelectSim_ This R package implements the SelectSim methodology to infer evolutionary dependencies between functional alterations in cancer..html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/CSOgroup_SelectSim_ This R package implements the SelectSim methodology to infer evolutionary dependencies between functional alterations in cancer..html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0013",
+      "status": "moved",
+      "old_rel_path": "CSOgroup_SelectSim_ This R package implements the SelectSim methodology to infer evolutionary dependencies between functional alterations in cancer._files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/CSOgroup_SelectSim_ This R package implements the SelectSim methodology to infer evolutionary dependencies between functional alterations in cancer._files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0014",
+      "status": "moved",
+      "old_rel_path": "Cancer across the tree of life_ cooperation and cheating in multicellularity _ Philosophical Transactions of the Royal Society B _ The Royal Society.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Cancer across the tree of life_ cooperation and cheating in multicellularity _ Philosophical Transactions of the Royal Society B _ The Royal Society.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0014",
+      "status": "moved",
+      "old_rel_path": "Cancer across the tree of life_ cooperation and cheating in multicellularity _ Philosophical Transactions of the Royal Society B _ The Royal Society_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Cancer across the tree of life_ cooperation and cheating in multicellularity _ Philosophical Transactions of the Royal Society B _ The Royal Society_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0015",
+      "status": "moved",
+      "old_rel_path": "Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment _ Nature Genetics.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0015",
+      "status": "moved",
+      "old_rel_path": "Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment _ Nature Genetics_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0016",
+      "status": "moved",
+      "old_rel_path": "Cell death and cancer_ Metabolic interconnections_ Cell Reports.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Cell death and cancer_ Metabolic interconnections_ Cell Reports.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0016",
+      "status": "moved",
+      "old_rel_path": "Cell death and cancer_ Metabolic interconnections_ Cell Reports_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Cell death and cancer_ Metabolic interconnections_ Cell Reports_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0017",
+      "status": "moved",
+      "old_rel_path": "Cellular adaptation to cancer therapy along a resistance continuum _ Nature.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Cellular adaptation to cancer therapy along a resistance continuum _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0017",
+      "status": "moved",
+      "old_rel_path": "Cellular adaptation to cancer therapy along a resistance continuum _ Nature_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Cellular adaptation to cancer therapy along a resistance continuum _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0018",
+      "status": "moved",
+      "old_rel_path": "Cross-tissue multicellular coordination and its rewiring in cancer _ Nature.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Cross-tissue multicellular coordination and its rewiring in cancer _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0018",
+      "status": "moved",
+      "old_rel_path": "Cross-tissue multicellular coordination and its rewiring in cancer _ Nature_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Cross-tissue multicellular coordination and its rewiring in cancer _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0019",
+      "status": "moved",
+      "old_rel_path": "Decoding mTOR signalling heterogeneity in the tumour microenvironment using multiplexed imaging and graph convolutional networks _ bioRxiv.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Decoding mTOR signalling heterogeneity in the tumour microenvironment using multiplexed imaging and graph convolutional networks _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0019",
+      "status": "moved",
+      "old_rel_path": "Decoding mTOR signalling heterogeneity in the tumour microenvironment using multiplexed imaging and graph convolutional networks _ bioRxiv_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Decoding mTOR signalling heterogeneity in the tumour microenvironment using multiplexed imaging and graph convolutional networks _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0020",
+      "status": "moved",
+      "old_rel_path": "Deep Visual Proteomics reveals DNA replication stress as a hallmark of Signet Ring Cell Carcinoma _ bioRxiv.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Deep Visual Proteomics reveals DNA replication stress as a hallmark of Signet Ring Cell Carcinoma _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0020",
+      "status": "moved",
+      "old_rel_path": "Deep Visual Proteomics reveals DNA replication stress as a hallmark of Signet Ring Cell Carcinoma _ bioRxiv_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Deep Visual Proteomics reveals DNA replication stress as a hallmark of Signet Ring Cell Carcinoma _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0021",
+      "status": "moved",
+      "old_rel_path": "Deep profiling of gene expression across 18 human cancers _ Nature Biomedical Engineering.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Deep profiling of gene expression across 18 human cancers _ Nature Biomedical Engineering.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0021",
+      "status": "moved",
+      "old_rel_path": "Deep profiling of gene expression across 18 human cancers _ Nature Biomedical Engineering_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Deep profiling of gene expression across 18 human cancers _ Nature Biomedical Engineering_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0022",
+      "status": "moved",
+      "old_rel_path": "Developing dietary interventions as therapy for cancer _ Nature Reviews Cancer.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Developing dietary interventions as therapy for cancer _ Nature Reviews Cancer.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0022",
+      "status": "moved",
+      "old_rel_path": "Developing dietary interventions as therapy for cancer _ Nature Reviews Cancer_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Developing dietary interventions as therapy for cancer _ Nature Reviews Cancer_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0023",
+      "status": "moved",
+      "old_rel_path": "Discover drug targets with Europe PMC Machine Learning Dataset and Open Targets - YouTube.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Discover drug targets with Europe PMC Machine Learning Dataset and Open Targets - YouTube.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0023",
+      "status": "moved",
+      "old_rel_path": "Discover drug targets with Europe PMC Machine Learning Dataset and Open Targets - YouTube_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Discover drug targets with Europe PMC Machine Learning Dataset and Open Targets - YouTube_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0024",
+      "status": "moved",
+      "old_rel_path": "DropBlot_ single-cell western blotting of chemically fixed cancer cells _ Nature Communications.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/DropBlot_ single-cell western blotting of chemically fixed cancer cells _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0024",
+      "status": "moved",
+      "old_rel_path": "DropBlot_ single-cell western blotting of chemically fixed cancer cells _ Nature Communications_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/DropBlot_ single-cell western blotting of chemically fixed cancer cells _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0025",
+      "status": "moved",
+      "old_rel_path": "Enabling whole genome sequencing analysis from FFPE specimens in clinical oncology _ Nature Communications.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Enabling whole genome sequencing analysis from FFPE specimens in clinical oncology _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0025",
+      "status": "moved",
+      "old_rel_path": "Enabling whole genome sequencing analysis from FFPE specimens in clinical oncology _ Nature Communications_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Enabling whole genome sequencing analysis from FFPE specimens in clinical oncology _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0026",
+      "status": "moved",
+      "old_rel_path": "Endogenous retroviruses mediate transcriptional rewiring in response to oncogenic signaling in colorectal cancer _ Science Advances.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Endogenous retroviruses mediate transcriptional rewiring in response to oncogenic signaling in colorectal cancer _ Science Advances.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0026",
+      "status": "moved",
+      "old_rel_path": "Endogenous retroviruses mediate transcriptional rewiring in response to oncogenic signaling in colorectal cancer _ Science Advances_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Endogenous retroviruses mediate transcriptional rewiring in response to oncogenic signaling in colorectal cancer _ Science Advances_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0027",
+      "status": "moved",
+      "old_rel_path": "Engineering focusing on cancer_ Cancer Cell.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Engineering focusing on cancer_ Cancer Cell.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0027",
+      "status": "moved",
+      "old_rel_path": "Engineering focusing on cancer_ Cancer Cell_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Engineering focusing on cancer_ Cancer Cell_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0028",
+      "status": "moved",
+      "old_rel_path": "Epigenetic plasticity cooperates with cell-cell interactions to direct pancreatic tumorigenesis _ Science.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Epigenetic plasticity cooperates with cell-cell interactions to direct pancreatic tumorigenesis _ Science.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0028",
+      "status": "moved",
+      "old_rel_path": "Epigenetic plasticity cooperates with cell-cell interactions to direct pancreatic tumorigenesis _ Science_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Epigenetic plasticity cooperates with cell-cell interactions to direct pancreatic tumorigenesis _ Science_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0029",
+      "status": "moved",
+      "old_rel_path": "Fig. 1 _ Signal Transduction and Targeted Therapy.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Fig. 1 _ Signal Transduction and Targeted Therapy.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0029",
+      "status": "moved",
+      "old_rel_path": "Fig. 1 _ Signal Transduction and Targeted Therapy_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Fig. 1 _ Signal Transduction and Targeted Therapy_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0030",
+      "status": "moved",
+      "old_rel_path": "Frontiers _ Discovering Anti-Cancer Drugs via Computational Methods.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Frontiers _ Discovering Anti-Cancer Drugs via Computational Methods.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0030",
+      "status": "moved",
+      "old_rel_path": "Frontiers _ Discovering Anti-Cancer Drugs via Computational Methods_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Frontiers _ Discovering Anti-Cancer Drugs via Computational Methods_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0031",
+      "status": "moved",
+      "old_rel_path": "Frontiers _ Multi-Omic Data Improve Prediction of Personalized Tumor Suppressors and Oncogenes.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Frontiers _ Multi-Omic Data Improve Prediction of Personalized Tumor Suppressors and Oncogenes.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0031",
+      "status": "moved",
+      "old_rel_path": "Frontiers _ Multi-Omic Data Improve Prediction of Personalized Tumor Suppressors and Oncogenes_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Frontiers _ Multi-Omic Data Improve Prediction of Personalized Tumor Suppressors and Oncogenes_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0032",
+      "status": "moved",
+      "old_rel_path": "Frontiers _ NetRank Recovers Known Cancer Hallmark Genes as Universal Biomarker Signature for Cancer Outcome Prediction _ Bioinformatics.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Frontiers _ NetRank Recovers Known Cancer Hallmark Genes as Universal Biomarker Signature for Cancer Outcome Prediction _ Bioinformatics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0032",
+      "status": "moved",
+      "old_rel_path": "Frontiers _ NetRank Recovers Known Cancer Hallmark Genes as Universal Biomarker Signature for Cancer Outcome Prediction _ Bioinformatics_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Frontiers _ NetRank Recovers Known Cancer Hallmark Genes as Universal Biomarker Signature for Cancer Outcome Prediction _ Bioinformatics_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0033",
+      "status": "moved",
+      "old_rel_path": "Functional Impact of Protein–RNA Variation in Clinical Cancer Analyses - Molecular & Cellular Proteomics.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Functional Impact of Protein–RNA Variation in Clinical Cancer Analyses - Molecular & Cellular Proteomics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0033",
+      "status": "moved",
+      "old_rel_path": "Functional Impact of Protein–RNA Variation in Clinical Cancer Analyses - Molecular & Cellular Proteomics_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Functional Impact of Protein–RNA Variation in Clinical Cancer Analyses - Molecular & Cellular Proteomics_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0034",
+      "status": "moved",
+      "old_rel_path": "Genome-wide identification and analysis of prognostic features in human cancers - ScienceDirect.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Genome-wide identification and analysis of prognostic features in human cancers - ScienceDirect.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0034",
+      "status": "moved",
+      "old_rel_path": "Genome-wide identification and analysis of prognostic features in human cancers - ScienceDirect_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Genome-wide identification and analysis of prognostic features in human cancers - ScienceDirect_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0035",
+      "status": "moved",
+      "old_rel_path": "Genome-wide identification and analysis of prognostic features in human cancers_ Cell Reports.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Genome-wide identification and analysis of prognostic features in human cancers_ Cell Reports.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0035",
+      "status": "moved",
+      "old_rel_path": "Genome-wide identification and analysis of prognostic features in human cancers_ Cell Reports_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Genome-wide identification and analysis of prognostic features in human cancers_ Cell Reports_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0036",
+      "status": "moved",
+      "old_rel_path": "Global loss of promoter–enhancer connectivity and rebalancing of gene expression during early colorectal cancer carcinogenesis _ Nature Cancer.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Global loss of promoter–enhancer connectivity and rebalancing of gene expression during early colorectal cancer carcinogenesis _ Nature Cancer.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0036",
+      "status": "moved",
+      "old_rel_path": "Global loss of promoter–enhancer connectivity and rebalancing of gene expression during early colorectal cancer carcinogenesis _ Nature Cancer_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Global loss of promoter–enhancer connectivity and rebalancing of gene expression during early colorectal cancer carcinogenesis _ Nature Cancer_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0037",
+      "status": "moved",
+      "old_rel_path": "Glycosaminoglycan-driven lipoprotein uptake protects tumours from ferroptosis _ Nature.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Glycosaminoglycan-driven lipoprotein uptake protects tumours from ferroptosis _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0037",
+      "status": "moved",
+      "old_rel_path": "Glycosaminoglycan-driven lipoprotein uptake protects tumours from ferroptosis _ Nature_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Glycosaminoglycan-driven lipoprotein uptake protects tumours from ferroptosis _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0038",
+      "status": "moved",
+      "old_rel_path": "HMF Catalog.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/HMF Catalog.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0038",
+      "status": "moved",
+      "old_rel_path": "HMF Catalog_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/HMF Catalog_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0039",
+      "status": "moved",
+      "old_rel_path": "HONeYBEE_ enabling scalable multimodal AI in oncology through foundation model-driven embeddings _ npj Digital Medicine.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/HONeYBEE_ enabling scalable multimodal AI in oncology through foundation model-driven embeddings _ npj Digital Medicine.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0039",
+      "status": "moved",
+      "old_rel_path": "HONeYBEE_ enabling scalable multimodal AI in oncology through foundation model-driven embeddings _ npj Digital Medicine_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/HONeYBEE_ enabling scalable multimodal AI in oncology through foundation model-driven embeddings _ npj Digital Medicine_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0040",
+      "status": "moved",
+      "old_rel_path": "Home page - Cancerrxgene - Genomics of Drug Sensitivity in Cancer.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Home page - Cancerrxgene - Genomics of Drug Sensitivity in Cancer.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0040",
+      "status": "moved",
+      "old_rel_path": "Home page - Cancerrxgene - Genomics of Drug Sensitivity in Cancer_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Home page - Cancerrxgene - Genomics of Drug Sensitivity in Cancer_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0041",
+      "status": "moved",
+      "old_rel_path": "How cancer cells quickly learn to dodge a key drug _ Journal Club _ PNAS.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/How cancer cells quickly learn to dodge a key drug _ Journal Club _ PNAS.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0041",
+      "status": "moved",
+      "old_rel_path": "How cancer cells quickly learn to dodge a key drug _ Journal Club _ PNAS_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/How cancer cells quickly learn to dodge a key drug _ Journal Club _ PNAS_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0042",
+      "status": "moved",
+      "old_rel_path": "How cancer hijacks the nervous system to grow and spread.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/How cancer hijacks the nervous system to grow and spread.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0042",
+      "status": "moved",
+      "old_rel_path": "How cancer hijacks the nervous system to grow and spread_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/How cancer hijacks the nervous system to grow and spread_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0043",
+      "status": "moved",
+      "old_rel_path": "Inferring cancer type-specific patterns of metastatic spread using Metient _ Nature Methods.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Inferring cancer type-specific patterns of metastatic spread using Metient _ Nature Methods.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0043",
+      "status": "moved",
+      "old_rel_path": "Inferring cancer type-specific patterns of metastatic spread using Metient _ Nature Methods_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Inferring cancer type-specific patterns of metastatic spread using Metient _ Nature Methods_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0044",
+      "status": "moved",
+      "old_rel_path": "Integrative pan-cancer genomic and transcriptomic analyses of refractory metastatic cancer _ medRxiv.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Integrative pan-cancer genomic and transcriptomic analyses of refractory metastatic cancer _ medRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0044",
+      "status": "moved",
+      "old_rel_path": "Integrative pan-cancer genomic and transcriptomic analyses of refractory metastatic cancer _ medRxiv_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Integrative pan-cancer genomic and transcriptomic analyses of refractory metastatic cancer _ medRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0045",
+      "status": "moved",
+      "old_rel_path": "Kreftkonferansen 2025.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Kreftkonferansen 2025.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0045",
+      "status": "moved",
+      "old_rel_path": "Kreftkonferansen 2025_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Kreftkonferansen 2025_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0046",
+      "status": "moved",
+      "old_rel_path": "LORIS robustly predicts patient outcomes with immune checkpoint blockade therapy using common clinical, pathologic and genomic features _ Nature Cancer.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/LORIS robustly predicts patient outcomes with immune checkpoint blockade therapy using common clinical, pathologic and genomic features _ Nature Cancer.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0046",
+      "status": "moved",
+      "old_rel_path": "LORIS robustly predicts patient outcomes with immune checkpoint blockade therapy using common clinical, pathologic and genomic features _ Nature Cancer_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/LORIS robustly predicts patient outcomes with immune checkpoint blockade therapy using common clinical, pathologic and genomic features _ Nature Cancer_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0047",
+      "status": "moved",
+      "old_rel_path": "Learning to estimate sample-specific transcriptional networks for 7,000 tumors _ PNAS.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Learning to estimate sample-specific transcriptional networks for 7,000 tumors _ PNAS.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0047",
+      "status": "moved",
+      "old_rel_path": "Learning to estimate sample-specific transcriptional networks for 7,000 tumors _ PNAS_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Learning to estimate sample-specific transcriptional networks for 7,000 tumors _ PNAS_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0048",
+      "status": "moved",
+      "old_rel_path": "Leave No Data Behind_ Exploring a new paradigm in oncology with foundation models and large language models_ Cell Reports Medicine.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Leave No Data Behind_ Exploring a new paradigm in oncology with foundation models and large language models_ Cell Reports Medicine.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0048",
+      "status": "moved",
+      "old_rel_path": "Leave No Data Behind_ Exploring a new paradigm in oncology with foundation models and large language models_ Cell Reports Medicine_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Leave No Data Behind_ Exploring a new paradigm in oncology with foundation models and large language models_ Cell Reports Medicine_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0049",
+      "status": "moved",
+      "old_rel_path": "MLapp.pdf",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/MLapp.pdf"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0050",
+      "status": "moved",
+      "old_rel_path": "Media-Guide_TBoC2.pdf",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Media-Guide_TBoC2.pdf"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0051",
+      "status": "moved",
+      "old_rel_path": "Models and datasets · OnCo.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Models and datasets · OnCo.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0051",
+      "status": "moved",
+      "old_rel_path": "Models and datasets · OnCo_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Models and datasets · OnCo_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0052",
+      "status": "moved",
+      "old_rel_path": "New generation of cancer-preventing vaccines could wipe out tumors before they form _ Science _ AAAS.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/New generation of cancer-preventing vaccines could wipe out tumors before they form _ Science _ AAAS.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0052",
+      "status": "moved",
+      "old_rel_path": "New generation of cancer-preventing vaccines could wipe out tumors before they form _ Science _ AAAS_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/New generation of cancer-preventing vaccines could wipe out tumors before they form _ Science _ AAAS_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0053",
+      "status": "moved",
+      "old_rel_path": "OpenOnco_ Cancer Tests—Collected, Curated, Explained.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/OpenOnco_ Cancer Tests—Collected, Curated, Explained.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0053",
+      "status": "moved",
+      "old_rel_path": "OpenOnco_ Cancer Tests—Collected, Curated, Explained_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/OpenOnco_ Cancer Tests—Collected, Curated, Explained_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0054",
+      "status": "moved",
+      "old_rel_path": "PULPO_ Pipeline of understanding large-scale patterns of oncogenomic signatures _ bioRxiv.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/PULPO_ Pipeline of understanding large-scale patterns of oncogenomic signatures _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0054",
+      "status": "moved",
+      "old_rel_path": "PULPO_ Pipeline of understanding large-scale patterns of oncogenomic signatures _ bioRxiv_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/PULPO_ Pipeline of understanding large-scale patterns of oncogenomic signatures _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0055",
+      "status": "moved",
+      "old_rel_path": "Quantitative Proteomics of the Cancer Cell Line Encyclopedia_ Cell.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Quantitative Proteomics of the Cancer Cell Line Encyclopedia_ Cell.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0055",
+      "status": "moved",
+      "old_rel_path": "Quantitative Proteomics of the Cancer Cell Line Encyclopedia_ Cell_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Quantitative Proteomics of the Cancer Cell Line Encyclopedia_ Cell_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0056",
+      "status": "moved",
+      "old_rel_path": "RNA polymerase II at histone genes predicts outcome in human cancer _ Science.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/RNA polymerase II at histone genes predicts outcome in human cancer _ Science.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0056",
+      "status": "moved",
+      "old_rel_path": "RNA polymerase II at histone genes predicts outcome in human cancer _ Science_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/RNA polymerase II at histone genes predicts outcome in human cancer _ Science_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0057",
+      "status": "moved",
+      "old_rel_path": "RNA sequestration in P-bodies sustains myeloid leukaemia _ Nature Cell Biology.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/RNA sequestration in P-bodies sustains myeloid leukaemia _ Nature Cell Biology.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0057",
+      "status": "moved",
+      "old_rel_path": "RNA sequestration in P-bodies sustains myeloid leukaemia _ Nature Cell Biology_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/RNA sequestration in P-bodies sustains myeloid leukaemia _ Nature Cell Biology_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0058",
+      "status": "moved",
+      "old_rel_path": "Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations _ bioRxiv.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations _ bioRxiv.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0058",
+      "status": "moved",
+      "old_rel_path": "Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations _ bioRxiv_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations _ bioRxiv_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0059",
+      "status": "moved",
+      "old_rel_path": "Self-Normalizing Multi-Omics Neural Network for Pan-Cancer Prognostication.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Self-Normalizing Multi-Omics Neural Network for Pan-Cancer Prognostication.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0059",
+      "status": "moved",
+      "old_rel_path": "Self-Normalizing Multi-Omics Neural Network for Pan-Cancer Prognostication_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Self-Normalizing Multi-Omics Neural Network for Pan-Cancer Prognostication_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0060",
+      "status": "moved",
+      "old_rel_path": "Sharing data from the Human Tumor Atlas Network through standards, infrastructure and community engagement _ Nature Methods.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Sharing data from the Human Tumor Atlas Network through standards, infrastructure and community engagement _ Nature Methods.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0060",
+      "status": "moved",
+      "old_rel_path": "Sharing data from the Human Tumor Atlas Network through standards, infrastructure and community engagement _ Nature Methods_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Sharing data from the Human Tumor Atlas Network through standards, infrastructure and community engagement _ Nature Methods_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0061",
+      "status": "moved",
+      "old_rel_path": "Spatial distribution of the proteome in the human body and in cancers _ Nature.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Spatial distribution of the proteome in the human body and in cancers _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0061",
+      "status": "moved",
+      "old_rel_path": "Spatial distribution of the proteome in the human body and in cancers _ Nature_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Spatial distribution of the proteome in the human body and in cancers _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0062",
+      "status": "moved",
+      "old_rel_path": "Spatial landscapes of cancers_ insights and opportunities _ Nature Reviews Clinical Oncology.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Spatial landscapes of cancers_ insights and opportunities _ Nature Reviews Clinical Oncology.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0062",
+      "status": "moved",
+      "old_rel_path": "Spatial landscapes of cancers_ insights and opportunities _ Nature Reviews Clinical Oncology_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/Spatial landscapes of cancers_ insights and opportunities _ Nature Reviews Clinical Oncology_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0063",
+      "status": "moved",
+      "old_rel_path": "Succinate links TCA cycle dysfunction to oncogenesis by inhibiting HIF-α prolyl hydroxylase - ScienceDirect.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Succinate links TCA cycle dysfunction to oncogenesis by inhibiting HIF-α prolyl hydroxylase - ScienceDirect.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0063",
+      "status": "moved",
+      "old_rel_path": "Succinate links TCA cycle dysfunction to oncogenesis by inhibiting HIF-α prolyl hydroxylase - ScienceDirect_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Succinate links TCA cycle dysfunction to oncogenesis by inhibiting HIF-α prolyl hydroxylase - ScienceDirect_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0064",
+      "status": "moved",
+      "old_rel_path": "TISCH.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/TISCH.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0064",
+      "status": "moved",
+      "old_rel_path": "TISCH_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/TISCH_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0065",
+      "status": "moved",
+      "old_rel_path": "Tackling the complexity of cancer with generative models_ Cell.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Tackling the complexity of cancer with generative models_ Cell.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0065",
+      "status": "moved",
+      "old_rel_path": "Tackling the complexity of cancer with generative models_ Cell_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/Tackling the complexity of cancer with generative models_ Cell_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0066",
+      "status": "moved",
+      "old_rel_path": "The end of the genetic paradigm of cancer _ PLOS Biology.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/The end of the genetic paradigm of cancer _ PLOS Biology.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0066",
+      "status": "moved",
+      "old_rel_path": "The end of the genetic paradigm of cancer _ PLOS Biology_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/The end of the genetic paradigm of cancer _ PLOS Biology_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0067",
+      "status": "moved",
+      "old_rel_path": "The future of early cancer detection _ Nature Medicine.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/The future of early cancer detection _ Nature Medicine.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0067",
+      "status": "moved",
+      "old_rel_path": "The future of early cancer detection _ Nature Medicine_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/The future of early cancer detection _ Nature Medicine_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0068",
+      "status": "moved",
+      "old_rel_path": "The origin of novel traits in cancer_ Trends in Cancer.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/The origin of novel traits in cancer_ Trends in Cancer.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0068",
+      "status": "moved",
+      "old_rel_path": "The origin of novel traits in cancer_ Trends in Cancer_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/The origin of novel traits in cancer_ Trends in Cancer_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0069",
+      "status": "moved",
+      "old_rel_path": "The surfaceome of multiple myeloma cells suggests potential immunotherapeutic strategies and protein markers of drug resistance _ Nature Communications.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/The surfaceome of multiple myeloma cells suggests potential immunotherapeutic strategies and protein markers of drug resistance _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0069",
+      "status": "moved",
+      "old_rel_path": "The surfaceome of multiple myeloma cells suggests potential immunotherapeutic strategies and protein markers of drug resistance _ Nature Communications_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/The surfaceome of multiple myeloma cells suggests potential immunotherapeutic strategies and protein markers of drug resistance _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0070",
+      "status": "moved",
+      "old_rel_path": "The transcriptomic architecture of common cancers reflects synthetic lethal interactions _ Nature Genetics.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/The transcriptomic architecture of common cancers reflects synthetic lethal interactions _ Nature Genetics.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0070",
+      "status": "moved",
+      "old_rel_path": "The transcriptomic architecture of common cancers reflects synthetic lethal interactions _ Nature Genetics_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/The transcriptomic architecture of common cancers reflects synthetic lethal interactions _ Nature Genetics_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0071",
+      "status": "moved",
+      "old_rel_path": "Transient loss of Polycomb components induces an epigenetic cancer fate _ Nature.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Transient loss of Polycomb components induces an epigenetic cancer fate _ Nature.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0071",
+      "status": "moved",
+      "old_rel_path": "Transient loss of Polycomb components induces an epigenetic cancer fate _ Nature_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Transient loss of Polycomb components induces an epigenetic cancer fate _ Nature_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0072",
+      "status": "moved",
+      "old_rel_path": "Unveiling the A-to-I mRNA editing machinery and its regulation and evolution in fungi _ Nature Communications.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Unveiling the A-to-I mRNA editing machinery and its regulation and evolution in fungi _ Nature Communications.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0072",
+      "status": "moved",
+      "old_rel_path": "Unveiling the A-to-I mRNA editing machinery and its regulation and evolution in fungi _ Nature Communications_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Unveiling the A-to-I mRNA editing machinery and its regulation and evolution in fungi _ Nature Communications_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0073",
+      "status": "moved",
+      "old_rel_path": "Why Gen X is the First Generation to Have More Cancer than Their Parents _ by F. Perry Wilson, MD MSCE _ Jun, 2024 _ Medium.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Why Gen X is the First Generation to Have More Cancer than Their Parents _ by F. Perry Wilson, MD MSCE _ Jun, 2024 _ Medium.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0073",
+      "status": "moved",
+      "old_rel_path": "Why Gen X is the First Generation to Have More Cancer than Their Parents _ by F. Perry Wilson, MD MSCE _ Jun, 2024 _ Medium_files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/Why Gen X is the First Generation to Have More Cancer than Their Parents _ by F. Perry Wilson, MD MSCE _ Jun, 2024 _ Medium_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0074",
+      "status": "moved",
+      "old_rel_path": "Widespread Post-transcriptional Attenuation of Genomic Copy-Number Variation in Cancer - ScienceDirect.html",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Widespread Post-transcriptional Attenuation of Genomic Copy-Number Variation in Cancer - ScienceDirect.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0074",
+      "status": "moved",
+      "old_rel_path": "Widespread Post-transcriptional Attenuation of Genomic Copy-Number Variation in Cancer - ScienceDirect_files",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/Widespread Post-transcriptional Attenuation of Genomic Copy-Number Variation in Cancer - ScienceDirect_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0075",
+      "status": "moved",
+      "old_rel_path": "_ Curated Cancer Cell Atlas.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/_ Curated Cancer Cell Atlas.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0075",
+      "status": "moved",
+      "old_rel_path": "_ Curated Cancer Cell Atlas_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/_ Curated Cancer Cell Atlas_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0076",
+      "status": "moved",
+      "old_rel_path": "animesh_Blood-Cancer-Dataset-Lukemia-Attri-MICCAI-2024.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/animesh_Blood-Cancer-Dataset-Lukemia-Attri-MICCAI-2024.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0076",
+      "status": "moved",
+      "old_rel_path": "animesh_Blood-Cancer-Dataset-Lukemia-Attri-MICCAI-2024_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/animesh_Blood-Cancer-Dataset-Lukemia-Attri-MICCAI-2024_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0077",
+      "status": "moved",
+      "old_rel_path": "evanpeikon_GSE_95077_ Analysis for _Amiloride, an old diuretic drug, is a potential therapeutic agent for multiple myeloma_.html",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/evanpeikon_GSE_95077_ Analysis for _Amiloride, an old diuretic drug, is a potential therapeutic agent for multiple myeloma_.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0077",
+      "status": "moved",
+      "old_rel_path": "evanpeikon_GSE_95077_ Analysis for _Amiloride, an old diuretic drug, is a potential therapeutic agent for multiple myeloma__files",
+      "new_rel_path": "cancer_therapeutics_resistance_prevention/evanpeikon_GSE_95077_ Analysis for _Amiloride, an old diuretic drug, is a potential therapeutic agent for multiple myeloma__files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0078",
+      "status": "moved",
+      "old_rel_path": "oncoanalyser_ Parameters.html",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/oncoanalyser_ Parameters.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0078",
+      "status": "moved",
+      "old_rel_path": "oncoanalyser_ Parameters_files",
+      "new_rel_path": "oncology_ai_multimodal_prognostics/oncoanalyser_ Parameters_files"
+    },
+    {
+      "kind": "file",
+      "id": "ONC-0079",
+      "status": "moved",
+      "old_rel_path": "tcga_rebuttal_tcga_gihawhi_rebuttal_31July23.R at master · gregpoore_tcga_rebuttal.html",
+      "new_rel_path": "cancer_genomics_evolution_atlases/tcga_rebuttal_tcga_gihawhi_rebuttal_31July23.R at master · gregpoore_tcga_rebuttal.html"
+    },
+    {
+      "kind": "paired_assets_dir",
+      "id": "ONC-0079",
+      "status": "moved",
+      "old_rel_path": "tcga_rebuttal_tcga_gihawhi_rebuttal_31July23.R at master · gregpoore_tcga_rebuttal_files",
+      "new_rel_path": "cancer_genomics_evolution_atlases/tcga_rebuttal_tcga_gihawhi_rebuttal_31July23.R at master · gregpoore_tcga_rebuttal_files"
+    },
+    {
+      "kind": "neoplasm_package_dir",
+      "id": "ONC-0080",
+      "status": "moved",
+      "old_rel_path": "neoplasm",
+      "new_rel_path": "cancer_genomics_evolution_atlases/neoplasm"
+    },
+    {
+      "kind": "tboc2_disc_asset",
+      "id": "ONC-TBOC2",
+      "status": "moved",
+      "old_rel_path": "AUTORUN.INF",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/_tboc2_disc_assets/AUTORUN.INF"
+    },
+    {
+      "kind": "tboc2_disc_asset",
+      "id": "ONC-TBOC2",
+      "status": "moved",
+      "old_rel_path": "BOC.ico",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/_tboc2_disc_assets/BOC.ico"
+    },
+    {
+      "kind": "tboc2_disc_asset",
+      "id": "ONC-TBOC2",
+      "status": "moved",
+      "old_rel_path": "Supplementary Sidebars",
+      "new_rel_path": "cancer_biology_epigenetics_metabolism/_tboc2_disc_assets/Supplementary Sidebars"
+    },
+    {
+      "kind": "orphaned_assets_dir",
+      "id": "ONC-ORPH-01",
+      "status": "moved",
+      "old_rel_path": "jvogan_motif_ An AI-native molecular biology workbench for Claude Science_ Claude opens sequence files and prepares analyses on request; you annotate, align, and review them in an interactive workspace._files",
+      "new_rel_path": "_orphaned_assets/jvogan_motif_ An AI-native molecular biology workbench for Claude Science_ Claude opens sequence files and prepares analyses on request; you annotate, align, and review them in an interactive workspace._files"
+    }
+  ]
+}

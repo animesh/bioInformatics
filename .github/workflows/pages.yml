@@ -1,0 +1,65 @@
+name: Deploy Biomedical Knowledge Graph to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Stage static GitHub Pages site
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp graph.html _site/index.html
+          cp graph.html _site/graph.html
+          for f in \
+            README.md \
+            TIMELINE_OF_DISCOVERIES.md \
+            EVIDENCE_QUOTES_BY_CONCEPT.md \
+            IDEA_HIERARCHY.md \
+            CONCEPTS_GUIDE.md \
+            UNIFIED_LITERATURE_SUMMARY.md \
+            GRAPH_REPORT.md \
+            concepts_index.json \
+            vosviewer_network.json \
+            unified_literature_catalog.csv; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
+          if [ -d wiki ]; then cp -r wiki _site/wiki; fi
+          touch _site/.nojekyll
+          test -s _site/index.html
+          ls -lh _site/index.html
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

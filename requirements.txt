@@ -1,0 +1,7 @@
+networkx>=3.0
+numpy>=1.26
+scipy>=1.11
+igraph>=0.11
+leidenalg>=0.10
+graphifyy>=0.9
+requests>=2.31

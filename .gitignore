@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large raw catalog (tracked as unified_literature_catalog.json.gz) & build outputs
+unified_literature_catalog.json
+reproduced_corpus/
+_site/
+.DS_Store
+
